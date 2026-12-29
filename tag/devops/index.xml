@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>DevOps | Diego Souto</title><link>https://diegosouto.duckdns.org/tag/devops/</link><atom:link href="https://diegosouto.duckdns.org/tag/devops/index.xml" rel="self" type="application/rss+xml"/><description>DevOps</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>es</language><lastBuildDate>Mon, 30 Nov 2020 08:00:00 +0000</lastBuildDate><image><url>https://diegosouto.duckdns.org/media/icon_hudc39437d1c18a180f1fd3a241a77f63a_14142_512x512_fill_lanczos_center_3.png</url><title>DevOps</title><link>https://diegosouto.duckdns.org/tag/devops/</link></image><item><title>Kubernetes. Automatización de la implementación, el escalado y la administración de aplicaciones en contenedores</title><link>https://diegosouto.duckdns.org/talk/kubernetes.-automatizacion-de-la-implementacion-el-escalado-y-la-administracion-de-aplicaciones-en-contenedores/</link><pubDate>Mon, 30 Nov 2020 08:00:00 +0000</pubDate><guid>https://diegosouto.duckdns.org/talk/kubernetes.-automatizacion-de-la-implementacion-el-escalado-y-la-administracion-de-aplicaciones-en-contenedores/</guid><description/></item><item><title>Kubernetes. Automatización, escalado y administración de aplicaciones en contenedores</title><link>https://diegosouto.duckdns.org/publication/202012_altia_k8s/</link><pubDate>Mon, 30 Nov 2020 00:00:00 +0000</pubDate><guid>https://diegosouto.duckdns.org/publication/202012_altia_k8s/</guid><description>&lt;h2 id="datos-del-curso">Datos del curso&lt;/h2>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>DevOps | Diego Souto</title><link>https://diegosc78.github.io/tag/devops/</link><atom:link href="https://diegosc78.github.io/tag/devops/index.xml" rel="self" type="application/rss+xml"/><description>DevOps</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>es</language><lastBuildDate>Mon, 30 Nov 2020 08:00:00 +0000</lastBuildDate><image><url>https://diegosc78.github.io/media/icon_hudc39437d1c18a180f1fd3a241a77f63a_14142_512x512_fill_lanczos_center_3.png</url><title>DevOps</title><link>https://diegosc78.github.io/tag/devops/</link></image><item><title>Kubernetes. Automatización de la implementación, el escalado y la administración de aplicaciones en contenedores</title><link>https://diegosc78.github.io/talk/kubernetes.-automatizacion-de-la-implementacion-el-escalado-y-la-administracion-de-aplicaciones-en-contenedores/</link><pubDate>Mon, 30 Nov 2020 08:00:00 +0000</pubDate><guid>https://diegosc78.github.io/talk/kubernetes.-automatizacion-de-la-implementacion-el-escalado-y-la-administracion-de-aplicaciones-en-contenedores/</guid><description/></item><item><title>Kubernetes. Automatización, escalado y administración de aplicaciones en contenedores</title><link>https://diegosc78.github.io/publication/202012_altia_k8s/</link><pubDate>Mon, 30 Nov 2020 00:00:00 +0000</pubDate><guid>https://diegosc78.github.io/publication/202012_altia_k8s/</guid><description>&lt;h2 id="datos-del-curso">Datos del curso&lt;/h2>
 &lt;ul>
 &lt;li>Organismo: Altia&lt;/li>
 &lt;li>Fecha: 2020-12&lt;/li>
@@ -63,7 +63,7 @@
 &lt;p>SESIÓN 5. Prácticas finales&lt;/p>
 &lt;ul>
 &lt;li>Taller práctico: Desde el dockerfile al helm chart para una app de ejemplo que tenga un poco de todo: config, almacenamiento, ingress https, un cron&lt;/li>
-&lt;/ul></description></item><item><title>DevOps de microservicios con Red Hat OpenShift</title><link>https://diegosouto.duckdns.org/publication/201906_cntg_devopsopenshift/</link><pubDate>Thu, 13 Jun 2019 00:00:00 +0000</pubDate><guid>https://diegosouto.duckdns.org/publication/201906_cntg_devopsopenshift/</guid><description>&lt;h2 id="datos-del-curso">Datos del curso&lt;/h2>
+&lt;/ul></description></item><item><title>DevOps de microservicios con Red Hat OpenShift</title><link>https://diegosc78.github.io/publication/201906_cntg_devopsopenshift/</link><pubDate>Thu, 13 Jun 2019 00:00:00 +0000</pubDate><guid>https://diegosc78.github.io/publication/201906_cntg_devopsopenshift/</guid><description>&lt;h2 id="datos-del-curso">Datos del curso&lt;/h2>
 &lt;ul>
 &lt;li>Organismo: Centro de Novas Tecnoloxías de Galicia (CNTG)&lt;/li>
 &lt;li>Fecha: 2019-06&lt;/li>
@@ -76,14 +76,14 @@
 &lt;li>Introdución a Docker, Kubernetes y Openshift&lt;/li>
 &lt;li>Instalación&lt;/li>
 &lt;li>Integración DevOps con OpenShift (CI/CD)&lt;/li>
-&lt;/ul></description></item><item><title>Despliegue de aplicaciones con Docker</title><link>https://diegosouto.duckdns.org/publication/201704_cntg_docker/</link><pubDate>Fri, 28 Apr 2017 00:00:00 +0000</pubDate><guid>https://diegosouto.duckdns.org/publication/201704_cntg_docker/</guid><description>&lt;h2 id="datos-del-curso">Datos del curso&lt;/h2>
+&lt;/ul></description></item><item><title>Despliegue de aplicaciones con Docker</title><link>https://diegosc78.github.io/publication/201704_cntg_docker/</link><pubDate>Fri, 28 Apr 2017 00:00:00 +0000</pubDate><guid>https://diegosc78.github.io/publication/201704_cntg_docker/</guid><description>&lt;h2 id="datos-del-curso">Datos del curso&lt;/h2>
 &lt;ul>
 &lt;li>Organismo: Centro de Novas Tecnoloxías de Galicia (CNTG)&lt;/li>
 &lt;li>Fecha: 2017-04&lt;/li>
 &lt;li>Duración: 20h&lt;/li>
 &lt;li>Modalidad: presencial&lt;/li>
 &lt;li>Diploma acreditativo: disponible&lt;/li>
-&lt;/ul></description></item><item><title>Sistemas corporativos</title><link>https://diegosouto.duckdns.org/project/2017_sistemas/</link><pubDate>Thu, 02 Feb 2017 00:00:00 +0000</pubDate><guid>https://diegosouto.duckdns.org/project/2017_sistemas/</guid><description>&lt;ul>
+&lt;/ul></description></item><item><title>Sistemas corporativos</title><link>https://diegosc78.github.io/project/2017_sistemas/</link><pubDate>Thu, 02 Feb 2017 00:00:00 +0000</pubDate><guid>https://diegosc78.github.io/project/2017_sistemas/</guid><description>&lt;ul>
 &lt;li>&lt;strong>Objetivo:&lt;/strong> Soporte-mantenimiento de varios sistemas corporativos&lt;/li>
 &lt;li>&lt;strong>Mi rol en el proyecto:&lt;/strong> Jefe de proyecto. DevOps.&lt;/li>
 &lt;li>&lt;strong>Tipo de proyecto:&lt;/strong> soporte e implantación de soluciones&lt;/li>
@@ -106,14 +106,14 @@
 &lt;/li>
 &lt;li>&lt;strong>Tecnologías:&lt;/strong> Kubernetes, Sonatype Nexus, Jenkins, Sonarqube, Dependency-Track, Harbor, Moodle, LimeSurvey, SnipeIT, Metabase, Talend, &amp;hellip;&lt;/li>
 &lt;li>&lt;strong>Entorno funcional:&lt;/strong> consultoría tic y desarrollo&lt;/li>
-&lt;/ul></description></item><item><title>Aplicaciones a escala web</title><link>https://diegosouto.duckdns.org/publication/201603_cntg_appsescalaweb/</link><pubDate>Sun, 13 Mar 2016 00:00:00 +0000</pubDate><guid>https://diegosouto.duckdns.org/publication/201603_cntg_appsescalaweb/</guid><description>&lt;h2 id="datos-del-curso">Datos del curso&lt;/h2>
+&lt;/ul></description></item><item><title>Aplicaciones a escala web</title><link>https://diegosc78.github.io/publication/201603_cntg_appsescalaweb/</link><pubDate>Sun, 13 Mar 2016 00:00:00 +0000</pubDate><guid>https://diegosc78.github.io/publication/201603_cntg_appsescalaweb/</guid><description>&lt;h2 id="datos-del-curso">Datos del curso&lt;/h2>
 &lt;ul>
 &lt;li>Organismo: Centro de Novas Tecnoloxías de Galicia (CNTG)&lt;/li>
 &lt;li>Fecha: 2016-03&lt;/li>
 &lt;li>Duración: 4h&lt;/li>
 &lt;li>Modalidad: presencial&lt;/li>
 &lt;li>Diploma acreditativo: disponible&lt;/li>
-&lt;/ul></description></item><item><title>Contenedores. Introducción a Docker</title><link>https://diegosouto.duckdns.org/publication/201602_cntg_docker/</link><pubDate>Mon, 15 Feb 2016 00:00:00 +0000</pubDate><guid>https://diegosouto.duckdns.org/publication/201602_cntg_docker/</guid><description>&lt;h2 id="datos-del-curso">Datos del curso&lt;/h2>
+&lt;/ul></description></item><item><title>Contenedores. Introducción a Docker</title><link>https://diegosc78.github.io/publication/201602_cntg_docker/</link><pubDate>Mon, 15 Feb 2016 00:00:00 +0000</pubDate><guid>https://diegosc78.github.io/publication/201602_cntg_docker/</guid><description>&lt;h2 id="datos-del-curso">Datos del curso&lt;/h2>
 &lt;ul>
 &lt;li>Organismo: Centro de Novas Tecnoloxías de Galicia (CNTG)&lt;/li>
 &lt;li>Fecha: 2016-02&lt;/li>
