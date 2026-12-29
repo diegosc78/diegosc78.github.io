@@ -37,16 +37,16 @@
   "work": [
     {
       "company": "Altia",
-      "position": "Technology Strategy and Partnerships Manager",
+      "position": "Technology Strategy and Partners Manager",
       "startDate": "2023",
-      "summary": "- Member of the Global Risks Unit\n- Member of Innovation Laboratory Committee\n- Technology observatory and definition of the company's technology strategy\n- Management of partner relationships\n- Establishment of corporate architecture and development guidelines\n- Leadership of internal product evaluation team",
+      "summary": "- Corporate AI adoption leadership\n- Group Global Risks Unit member\n- Technology observatory and definition of the company's technology strategy\n- Management of partner relationships\n- Leadership of internal product evaluation team",
       "highlights": [
-        "Updating more than 10 tech radars for internal dissemination and decision-making",
+        "AI internal adoption leader: +30 custom AI agents, +20 MCPs, 3 copilots, +4500 users",
+        "Yearly updating +10 tech radars for internal dissemination and decision-making",
         "Defining the company's technology strategy: training, certifications, innovation, alliances, ...",
-        "Managing relationships with more than 90 technology partners",
-        "Establishing corporate architecture and development guidelines",
+        "Managing relationships with more than 100 technology partners",
         "Establishing global risk mitigation strategies linked to technology",
-        "More than 5 product evaluations per year",
+        "Multiple product evaluations per year",
         "Updating and maintaining the solutions catalog",
         "Leadering some internal innovative projects"
       ],
@@ -226,8 +226,14 @@
         "Langgraph",
         "LiteLLM",
         "Langfuse",
-        "Inference Runtimes",
-        "Prompt Engineering",
+        "vLLM",
+        "Harness Engineering",
+        "Open WebUI",
+        "Hermes",
+        "OpenCode",
+        "OpenSpec",
+        "Typesense",
+        "MCP",
         "Qdrant"
       ]
     },
@@ -239,6 +245,7 @@
         "Mashups",
         "OpenData",
         "GIS",
+        "ZWave",
         "IoT Gateways/Nodes"
       ]
     },
@@ -341,8 +348,8 @@
       "name": "Project management",
       "level": "Master",
       "keywords": [
+        "SCRUM: PO, SM",
         "PMP",
-        "SCRUM",
         "ITIL",
         "CMMI",
         "Product Manager",
@@ -428,7 +435,7 @@
         "AI Agentic Coding",
         "OSS Models",
         "Agentic Architectures",
-        "GraphRAG"
+        "Autonomous Agents"
       ]
     },
     {
@@ -450,9 +457,7 @@
         "Kubernetes",
         "Helm",
         "Self-hosted OSS",
-        "Proxmox",
-        "Calibre-web",
-        "Navidrome"
+        "Proxmox"
       ]
     },
     {
@@ -464,6 +469,7 @@
         "Jenkins",
         "Sonarqube",
         "Airflow",
+        "Forgejo/Github",
         "ArgoCD"
       ]
     }
@@ -473,15 +479,30 @@
       "name": "MyAssistant: AI Chat app and agents for internal use",
       "description": "Design and development of an AI chat application with agent capabilities for internal use within the company, integrating with various internal systems and databases to enhance productivity and information retrieval.",
       "highlights": [
-        "Give quick access to valuable internal information.",
-        "Reduce human intervention in internal service desk.",
-        "Improve presales processes"
+        "+4500 users in several companies and countries",
+        "+30 agents. +20 MCPs",
+        "On-prem & cloud LLMs. Security from design"
       ],
-      "keywords": ["LLMs", "Qdrant", "Langgraph", "FastAPI", "Typesense", "Kubernetes", "LiteLLM", "Langfuse"],
+      "keywords": ["LLMs", "Qdrant", "Langgraph", "FastAPI", "Typesense", "Kubernetes", "LiteLLM", "Langfuse", "MCP", "Skills", "vLLM", "Open WebUI"],
       "startDate": "2024",
       "url": "https://myassistant.altia.es",
       "roles": [
-        "Project Manager"
+        "Product Manager"
+      ]
+    },
+    {
+      "name": "MyCopilot: gen AI solutions for SDLC-AI",
+      "description": "A full ecosystem of tools, skills, processes for extending human capabilities in Software Devel Cycle and IT Services. Also organizational change management",
+      "highlights": [
+        "+1500 users in several companies and countries",
+        "3 copilots. SDD. Several custom AI-enabled applications for SDLC",
+        "On-prem LLM, MCP gateway. Also skills registry"
+      ],
+      "keywords": ["LLMs", "LiteLLM", "Langfuse", "MetaMCP", "SkillsHub"],
+      "startDate": "2024",
+      "url": "https://llmproxy.altia.es",
+      "roles": [
+        "Product Manager"
       ]
     },
     {
