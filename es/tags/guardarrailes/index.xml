@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Guardarraíles |</title><link>https://diegosc78.github.io/es/tags/guardarrailes/</link><atom:link href="https://diegosc78.github.io/es/tags/guardarrailes/index.xml" rel="self" type="application/rss+xml"/><description>Guardarraíles</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>es-es</language><lastBuildDate>Fri, 04 Sep 2026 00:00:00 +0000</lastBuildDate><image><url>https://diegosc78.github.io/media/icon_hu_1d68d5a3f12fa3f3.png</url><title>Guardarraíles</title><link>https://diegosc78.github.io/es/tags/guardarrailes/</link></image><item><title>Guardarraíles para LLM en CPU: Triton detrás de LiteLLM</title><link>https://diegosc78.github.io/es/blog/llm-guardrails/</link><pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate><guid>https://diegosc78.github.io/es/blog/llm-guardrails/</guid><description>&lt;p&gt;Poner una pasarela de LLM delante de los usuarios es fácil; decidir qué no debe llegar nunca al modelo es más difícil. Este proyecto es una prueba de concepto de guardarraíles para
+que corren en CPUs modestas y están diseñados para añadir solo unas pocas decenas de milisegundos a cada petición.&lt;/p&gt;
+&lt;h2 id="qué-comprueba"&gt;Qué comprueba&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Prompt injection:&lt;/strong&gt; el modelo de ProtectAI basado en DeBERTa v3, cuantizado a INT8 y exportado a ONNX.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Jailbreak:&lt;/strong&gt; heurísticas rápidas con expresiones regulares más Prompt-Guard-86M de Meta (INT8 ONNX), evaluadas en paralelo.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Contenido prohibido:&lt;/strong&gt; un modelo de embeddings MiniLM multilingüe y un índice FAISS con unos 5.700 ejemplos curados en 10 categorías (español, inglés y portugués). Es &amp;ldquo;permitir por defecto&amp;rdquo;: una petición solo se bloquea cuando su similitud con la lista negra supera un umbral.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="arquitectura"&gt;Arquitectura&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-text" data-lang="text"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Client -&amp;gt; LiteLLM proxy (custom guardrail, pre-call hook)
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; | three parallel HTTP calls
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; v
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; Triton Inference Server
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; |-- injection (DeBERTa v3, INT8)
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; |-- jailbreak (Prompt-Guard, INT8)
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; `-- forbidden (MiniLM + FAISS)
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Las tres comprobaciones se ejecutan en paralelo desde el hook previo a la llamada de un guardarraíl personalizado de LiteLLM, de modo que la latencia total es aproximadamente la del modelo más lento más la RPC. El presupuesto de diseño es de 30 a 60 ms en CPU.&lt;/p&gt;
+&lt;h2 id="decisiones-de-diseño"&gt;Decisiones de diseño&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Todo es configurable.&lt;/strong&gt; Los umbrales, activar o desactivar cada comprobación, el número de vecinos, el timeout de inferencia y la ejecución en CPU o GPU son variables de entorno.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Fail-open o fail-closed.&lt;/strong&gt; Un parámetro decide si el fallo de un modelo bloquea la petición o la deja pasar.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Las políticas son datos.&lt;/strong&gt; Las categorías, las semillas curadas y las fuentes de datos de la lista negra viven en un YAML, y el índice se reconstruye con un solo comando.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Benchmarks honestos.&lt;/strong&gt; Los objetivos de benchmark imprimen latencias p50, p95 y p99 y peticiones por segundo, con valores por defecto prudentes porque las CPUs pequeñas pueden bloquearse con mucha concurrencia.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Preparado para Kubernetes.&lt;/strong&gt; Los modelos pueden subirse a almacenamiento compatible con S3, y un chart de Helm es la siguiente iteración.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="inicio-rápido"&gt;Inicio rápido&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;make prepare &lt;span class="c1"&gt;# download the models, quantize them and build the FAISS index&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;make build &lt;span class="o"&gt;&amp;amp;&amp;amp;&lt;/span&gt; make up
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;make smoke &lt;span class="c1"&gt;# benign and malicious prompts against the three checks&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id="lo-que-he-aprendido"&gt;Lo que he aprendido&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Los modelos pequeños bastan como primera línea de defensa.&lt;/strong&gt; Los modelos INT8 cuantizados mantienen los guardarraíles asequibles sin GPU.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Permitir por defecto exige ajuste.&lt;/strong&gt; Hay que medir umbrales y categorías con tráfico real antes de aplicarlos.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Prueba la pasarela sin un LLM real.&lt;/strong&gt; Un modelo simulado hace que los benchmarks sean repetibles y gratuitos.&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>

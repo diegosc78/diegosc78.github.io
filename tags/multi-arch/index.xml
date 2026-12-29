@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Multi-Arch |</title><link>https://diegosc78.github.io/tags/multi-arch/</link><atom:link href="https://diegosc78.github.io/tags/multi-arch/index.xml" rel="self" type="application/rss+xml"/><description>Multi-Arch</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 02 Apr 2021 00:00:00 +0000</lastBuildDate><image><url>https://diegosc78.github.io/media/icon_hu_1d68d5a3f12fa3f3.png</url><title>Multi-Arch</title><link>https://diegosc78.github.io/tags/multi-arch/</link></image><item><title>A lighter, multi-arch Docker image for Shinobi Video</title><link>https://diegosc78.github.io/blog/docker-shinobi/</link><pubDate>Fri, 02 Apr 2021 00:00:00 +0000</pubDate><guid>https://diegosc78.github.io/blog/docker-shinobi/</guid><description>&lt;p&gt;Shinobi is an open-source video-surveillance system. I wanted to run it on my home Kubernetes cluster, which mixes Raspberry Pi, rock64 and Intel boards, and I could not find an image that fitted: so I built my own, published as &lt;code&gt;ponte124/shinobi&lt;/code&gt; on Docker Hub.&lt;/p&gt;
+&lt;h2 id="what-is-different"&gt;What is different&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Multi-arch.&lt;/strong&gt; It targets ARM64 and x86 and is built with &lt;code&gt;buildx&lt;/code&gt; from a simple Makefile.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Docker-friendly.&lt;/strong&gt; Fewer layers, aggregated commands and a layout that makes the most of the build cache.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Newer bases.&lt;/strong&gt; When last reviewed it used a newer Node.js and a newer Debian than the official image, for fewer vulnerabilities and better performance.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Slim.&lt;/strong&gt; No database server inside (you bring your own MariaDB), no git and some useless files pruned for runtime.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A bit less insecure.&lt;/strong&gt; The runtime sits on a hardened base image and ships without a bunch of libraries and shell tools.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;MQTT plugin included.&lt;/strong&gt; It is handled by the image&amp;rsquo;s init script.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="quick-start"&gt;Quick start&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;git clone https://github.com/diegosc78/docker-shinobi
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;docker-compose up -d &lt;span class="o"&gt;&amp;amp;&amp;amp;&lt;/span&gt; docker-compose logs -f
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;The first start may fail because the database is not ready yet; wait a moment and restart the Shinobi container.&lt;/p&gt;
+&lt;h2 id="keeping-it-up-to-date"&gt;Keeping it up to date&lt;/h2&gt;
+&lt;p&gt;The repository keeps a short bumping checklist: review the official Dockerfiles, check the latest stable MQTT package, download, build and test with Docker Compose. It is an old-style Makefile on purpose, so anyone can rebuild the image with one command.&lt;/p&gt;
+&lt;h2 id="what-i-learned"&gt;What I learned&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;An image is a living artifact.&lt;/strong&gt; A checklist makes bumping versions safe and repeatable.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Contribute upstream when you can.&lt;/strong&gt; The goal was never to maintain a fork forever, but to have the improvements adopted by the official project.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Be honest in the README.&lt;/strong&gt; It is not an optimal image and comes with no warranty, and saying so up front is part of the documentation.&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>

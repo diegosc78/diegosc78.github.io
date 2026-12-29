@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Guardrails |</title><link>https://diegosc78.github.io/tags/guardrails/</link><atom:link href="https://diegosc78.github.io/tags/guardrails/index.xml" rel="self" type="application/rss+xml"/><description>Guardrails</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 04 Sep 2026 00:00:00 +0000</lastBuildDate><image><url>https://diegosc78.github.io/media/icon_hu_1d68d5a3f12fa3f3.png</url><title>Guardrails</title><link>https://diegosc78.github.io/tags/guardrails/</link></image><item><title>LLM guardrails on CPU: Triton behind LiteLLM</title><link>https://diegosc78.github.io/blog/llm-guardrails/</link><pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate><guid>https://diegosc78.github.io/blog/llm-guardrails/</guid><description>&lt;p&gt;Putting an LLM gateway in front of users is easy; deciding what must never reach the model is harder. This project is a proof of concept of guardrails for
+that run on modest CPUs and are designed to add only a few tens of milliseconds to each request.&lt;/p&gt;
+&lt;h2 id="what-it-checks"&gt;What it checks&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Prompt injection:&lt;/strong&gt; the ProtectAI DeBERTa v3 prompt-injection model, quantized to INT8 and exported to ONNX.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Jailbreak:&lt;/strong&gt; fast regular-expression heuristics plus Meta&amp;rsquo;s Prompt-Guard-86M (INT8 ONNX), evaluated in parallel.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Forbidden content:&lt;/strong&gt; a multilingual MiniLM embedding model and a FAISS index of about 5,700 curated examples in 10 categories (Spanish, English and Portuguese). It is default-allow: a request is blocked only when its similarity to the blacklist exceeds a threshold.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="architecture"&gt;Architecture&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-text" data-lang="text"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Client -&amp;gt; LiteLLM proxy (custom guardrail, pre-call hook)
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; | three parallel HTTP calls
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; v
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; Triton Inference Server
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; |-- injection (DeBERTa v3, INT8)
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; |-- jailbreak (Prompt-Guard, INT8)
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; `-- forbidden (MiniLM + FAISS)
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;The three checks run in parallel from the pre-call hook of a LiteLLM custom guardrail, so the total latency is roughly that of the slowest model plus the RPC. The design budget is 30 to 60 ms on CPU.&lt;/p&gt;
+&lt;h2 id="design-decisions"&gt;Design decisions&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Everything is configurable.&lt;/strong&gt; Thresholds, enabling or disabling each check, the number of neighbours, the inference timeout and CPU or GPU execution are environment variables.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Fail-open or fail-closed.&lt;/strong&gt; A flag decides whether a model failure blocks the request or lets it through.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Policies are data.&lt;/strong&gt; The categories, curated seeds and dataset sources of the blacklist live in a YAML file, and the index is rebuilt with one command.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Honest benchmarks.&lt;/strong&gt; The benchmark targets print p50, p95 and p99 latencies and requests per second, with conservative defaults because small CPUs can freeze under heavy concurrency.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Ready for Kubernetes.&lt;/strong&gt; The models can be pushed to S3-compatible storage, and a Helm chart is the next iteration.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="quick-start"&gt;Quick start&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;make prepare &lt;span class="c1"&gt;# download the models, quantize them and build the FAISS index&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;make build &lt;span class="o"&gt;&amp;amp;&amp;amp;&lt;/span&gt; make up
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;make smoke &lt;span class="c1"&gt;# benign and malicious prompts against the three checks&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id="what-i-learned"&gt;What I learned&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Small models are enough for a first line of defense.&lt;/strong&gt; Quantized INT8 models keep guardrails affordable without a GPU.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Default-allow needs tuning.&lt;/strong&gt; Thresholds and categories have to be measured against real traffic before enforcing them.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Test the gateway without a real LLM.&lt;/strong&gt; A mock model makes the benchmarks repeatable and free.&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>

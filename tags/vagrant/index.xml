@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Vagrant |</title><link>https://diegosc78.github.io/tags/vagrant/</link><atom:link href="https://diegosc78.github.io/tags/vagrant/index.xml" rel="self" type="application/rss+xml"/><description>Vagrant</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Sun, 20 Mar 2016 00:00:00 +0000</lastBuildDate><image><url>https://diegosc78.github.io/media/icon_hu_1d68d5a3f12fa3f3.png</url><title>Vagrant</title><link>https://diegosc78.github.io/tags/vagrant/</link></image><item><title>Vagrant development machines, since 2016</title><link>https://diegosc78.github.io/blog/vagrantdevmachine/</link><pubDate>Sun, 20 Mar 2016 00:00:00 +0000</pubDate><guid>https://diegosc78.github.io/blog/vagrantdevmachine/</guid><description>&lt;p&gt;A development environment that took a day to set up is a development environment nobody wants to rebuild. Since 2016 I have kept the machines I use for development as code: each one is a Vagrant definition for VirtualBox that can be created, provisioned and destroyed with a single command.&lt;/p&gt;
+&lt;h2 id="why-disposable-machines"&gt;Why disposable machines&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Reproducible.&lt;/strong&gt; The machine is defined in a &lt;code&gt;Vagrantfile&lt;/code&gt; and a few provisioning scripts, not in my memory.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Disposable.&lt;/strong&gt; If it gets messy, I destroy it and create it again.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Documented by construction.&lt;/strong&gt; The scripts are the list of what is installed.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="requirements"&gt;Requirements&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Vagrant&lt;/strong&gt; 2.3.4 or later.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;VirtualBox&lt;/strong&gt; 7.0 or later, with the guest additions image.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="the-life-cycle"&gt;The life cycle&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;vagrant up &lt;span class="c1"&gt;# create and provision the machine&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;vagrant provision &lt;span class="c1"&gt;# re-run the provisioning scripts&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;vagrant destroy &lt;span class="c1"&gt;# throw it away&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Before the first start I review the &lt;code&gt;Vagrantfile&lt;/code&gt; (memory, CPUs and so on). After the first boot, restart the machine and check that the screen resizes properly; if it does not, install the guest additions manually.&lt;/p&gt;
+&lt;h2 id="available-machines"&gt;Available machines&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;lubuntu-empty-2024:&lt;/strong&gt; a basic Lubuntu in Spanish with some tools, based on Ubuntu 22.04 LTS, with a graphical desktop. A 2026 version of the same machine is also in the repository.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;lubuntu-javadev-2019 and lubuntu-jenkins-docker-2018:&lt;/strong&gt; older machines that are no longer maintained, kept for reference and marked as such.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="what-i-learned"&gt;What I learned&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Mark what is no longer maintained.&lt;/strong&gt; Keeping old machines is useful as long as the README says use them at your own risk.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Version everything.&lt;/strong&gt; Having the history since 2016 shows how a development environment evolves.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Keep a short list of what is missing.&lt;/strong&gt; The to-do file asks for externalizing what gets installed into variables and removing useless applications such as games.&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>

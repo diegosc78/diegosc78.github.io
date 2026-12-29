@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Gestión Documental |</title><link>https://diegosc78.github.io/es/tags/gestion-documental/</link><atom:link href="https://diegosc78.github.io/es/tags/gestion-documental/index.xml" rel="self" type="application/rss+xml"/><description>Gestión Documental</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>es-es</language><lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate><image><url>https://diegosc78.github.io/media/icon_hu_1d68d5a3f12fa3f3.png</url><title>Gestión Documental</title><link>https://diegosc78.github.io/es/tags/gestion-documental/</link></image><item><title>Paperless-ngx con un parser de documentos nativo: un overlay mínimo</title><link>https://diegosc78.github.io/es/blog/paperless-ngx-anydoc/</link><pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate><guid>https://diegosc78.github.io/es/blog/paperless-ngx-anydoc/</guid><description>&lt;p&gt;
+es mi sistema de gestión documental. Por defecto depende de Apache Tika, un servicio Java, para leer archivos de Word, Excel o PowerPoint. Quería menos piezas en movimiento, así que sustituí ese paso por un parser nativo y, sobre todo, lo hice sin mantener un fork tradicional.&lt;/p&gt;
+&lt;h2 id="por-qué-un-overlay-y-no-un-fork"&gt;Por qué un overlay y no un fork&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;El repositorio no contiene Paperless-ngx.&lt;/strong&gt; Solo contiene mi delta: ficheros nuevos, cuatro parches pequeños (unas 110 líneas en total) y un Makefile.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Las actualizaciones siguen siendo baratas.&lt;/strong&gt; El Makefile descarga una release oficial, le aplica el delta, lo verifica y construye la imagen Docker.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;La huella es deliberadamente mínima.&lt;/strong&gt; Solo se parchean cuatro ficheros de upstream (registro de parsers, ajustes, documentación y la configuración de ejemplo); todo lo demás es nuevo o generado.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="qué-hace-el-parser"&gt;Qué hace el parser&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Extracción nativa.&lt;/strong&gt; &lt;code&gt;AnydocDocumentParser&lt;/code&gt; lee en proceso Word, Excel, PowerPoint, OpenDocument, RTF, EPUB y PDFs con texto nativo, usando librerías Rust (&lt;code&gt;anydoc&lt;/code&gt; y &lt;code&gt;pdf-inspector&lt;/code&gt;). Sin OCR, sin Tika y sin JVM.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Opcional y tolerante.&lt;/strong&gt; Se activa con &lt;code&gt;PAPERLESS_ANYDOC_ENABLED=true&lt;/code&gt;. Con un endpoint opcional de Gotenberg genera además la vista previa PDF de los documentos de ofimática; si Gotenberg no responde, el documento se ingiere igualmente, solo que sin vista previa.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Límites explícitos.&lt;/strong&gt; Los &lt;code&gt;.eml&lt;/code&gt; siguen necesitando Tika, no se extraen los metadatos de ofimática y los PDFs escaneados o mixtos pasan por el OCR de siempre.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="actualizar-a-una-nueva-release-de-upstream"&gt;Actualizar a una nueva release de upstream&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;make status &lt;span class="c1"&gt;# is there a release newer than the validated one?&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;make upgrade &lt;span class="c1"&gt;# download, apply, verify and save&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;make image smoke &lt;span class="c1"&gt;# Docker image and a test inside the container&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Cuando escribo esto, el overlay está validado contra Paperless-ngx v3.6.0, y una GitHub Action semanal avisa de nuevas releases de upstream y de parches que dejan de aplicarse. Si un parche falla, solo ese fichero queda con marcadores de conflicto, y la documentación explica qué pretende cada parche para poder rehacerlo a mano.&lt;/p&gt;
+&lt;h2 id="lo-que-he-aprendido"&gt;Lo que he aprendido&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Quédate con el delta, no con el fork.&lt;/strong&gt; Un overlay pequeño y verificado es más fácil de mantener que un fork de larga vida.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Escribe la documentación para dos tipos de lector.&lt;/strong&gt; La guía de mantenimiento tiene un atajo &amp;ldquo;si eres un LLM, ve directo al paso a paso&amp;rdquo;, porque las actualizaciones están pensadas para que pueda ejecutarlas un agente de IA de programación además de yo.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Haz explícitos los fallos.&lt;/strong&gt; Cada modo de fallo de la actualización tiene una fila en una tabla que dice qué significa y qué hacer.&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>

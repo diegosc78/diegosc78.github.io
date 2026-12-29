@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Cloud |</title><link>https://diegosc78.github.io/tags/cloud/</link><atom:link href="https://diegosc78.github.io/tags/cloud/index.xml" rel="self" type="application/rss+xml"/><description>Cloud</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Wed, 01 Sep 2021 00:00:00 +0000</lastBuildDate><image><url>https://diegosc78.github.io/media/icon_hu_1d68d5a3f12fa3f3.png</url><title>Cloud</title><link>https://diegosc78.github.io/tags/cloud/</link></image><item><title>Development and implementation of a social bond management system</title><link>https://diegosc78.github.io/projects/2021_bonos/</link><pubDate>Wed, 01 Sep 2021 00:00:00 +0000</pubDate><guid>https://diegosc78.github.io/projects/2021_bonos/</guid><description>&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Objective:&lt;/strong&gt; Development and implementation of a social bond management system&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Description:&lt;/strong&gt; Development and implementation of a social bond management system for emergency food aid at a local government entity, together with a supermarket chain as a collaborator, using a card&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;My role in the project:&lt;/strong&gt; Program manager&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Project type:&lt;/strong&gt; development and maintenance&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Status:&lt;/strong&gt; in support and maintenance&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Client:&lt;/strong&gt; local government&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Technologies:&lt;/strong&gt; Java, Spring boot, HTML5-CSS3, jHipster, Angular, &amp;hellip;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Functional domain:&lt;/strong&gt; Case file management, social services, aid management.&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>VAT registration and declaration</title><link>https://diegosc78.github.io/projects/2020_vat/</link><pubDate>Tue, 01 Sep 2020 00:00:00 +0000</pubDate><guid>https://diegosc78.github.io/projects/2020_vat/</guid><description>&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Objective:&lt;/strong&gt; Development of a management system for VAT declarations to European tax agencies&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;My role in the project:&lt;/strong&gt; Program manager&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Project type:&lt;/strong&gt; information systems development and implementation&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Status:&lt;/strong&gt; in production&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Client:&lt;/strong&gt; consultancy specialized in international VAT&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Technologies:&lt;/strong&gt; Java, Spring boot, HTML5-CSS3, jHipster, Angular, Camunda, UIPath, &amp;hellip;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Functional domain:&lt;/strong&gt; VAT management&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>

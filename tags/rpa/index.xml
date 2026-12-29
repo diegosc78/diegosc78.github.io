@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>RPA |</title><link>https://diegosc78.github.io/tags/rpa/</link><atom:link href="https://diegosc78.github.io/tags/rpa/index.xml" rel="self" type="application/rss+xml"/><description>RPA</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Tue, 01 Sep 2020 00:00:00 +0000</lastBuildDate><image><url>https://diegosc78.github.io/media/icon_hu_1d68d5a3f12fa3f3.png</url><title>RPA</title><link>https://diegosc78.github.io/tags/rpa/</link></image><item><title>VAT registration and declaration</title><link>https://diegosc78.github.io/projects/2020_vat/</link><pubDate>Tue, 01 Sep 2020 00:00:00 +0000</pubDate><guid>https://diegosc78.github.io/projects/2020_vat/</guid><description>&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Objective:&lt;/strong&gt; Development of a management system for VAT declarations to European tax agencies&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;My role in the project:&lt;/strong&gt; Program manager&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Project type:&lt;/strong&gt; information systems development and implementation&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Status:&lt;/strong&gt; in production&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Client:&lt;/strong&gt; consultancy specialized in international VAT&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Technologies:&lt;/strong&gt; Java, Spring boot, HTML5-CSS3, jHipster, Angular, Camunda, UIPath, &amp;hellip;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Functional domain:&lt;/strong&gt; VAT management&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>

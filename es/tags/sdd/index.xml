@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>SDD |</title><link>https://diegosc78.github.io/es/tags/sdd/</link><atom:link href="https://diegosc78.github.io/es/tags/sdd/index.xml" rel="self" type="application/rss+xml"/><description>SDD</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>es-es</language><lastBuildDate>Thu, 17 Sep 2026 00:00:00 +0000</lastBuildDate><image><url>https://diegosc78.github.io/media/icon_hu_1d68d5a3f12fa3f3.png</url><title>SDD</title><link>https://diegosc78.github.io/es/tags/sdd/</link></image><item><title>Orca y OpenCode en un contenedor: un servidor de programación multiagente</title><link>https://diegosc78.github.io/es/blog/orca-opencode-server/</link><pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate><guid>https://diegosc78.github.io/es/blog/orca-opencode-server/</guid><description>&lt;p&gt;Los agentes de IA para programar son más útiles cuando se pueden lanzar, supervisar y tirar con facilidad. Este repositorio empaqueta
+, un orquestador multiagente, junto con las herramientas que coordina en un único contenedor que funciona en cualquier sitio donde funcione Docker.&lt;/p&gt;
+&lt;h2 id="qué-lleva-dentro"&gt;Qué lleva dentro&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Orca:&lt;/strong&gt; orquesta varios agentes de IA trabajando en paralelo.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;OpenCode y Claude Code:&lt;/strong&gt; los agentes de programación que hacen el trabajo.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;OpenSpec:&lt;/strong&gt; desarrollo guiado por especificaciones, de modo que cada cambio parte de una especificación escrita.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Python y Node.js:&lt;/strong&gt; para ejecutar y probar el código que generan los agentes.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Una pila de escritorio sin pantalla:&lt;/strong&gt; Orca se distribuye como AppImage de escritorio, así que la imagen incluye las librerías X11 y el renderizado por software que necesita para funcionar sin display.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="cómo-está-construida"&gt;Cómo está construida&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Un Dockerfile pequeño&lt;/strong&gt; sobre &lt;code&gt;python:3.14-slim&lt;/code&gt;, con un usuario dedicado sin privilegios y sin credenciales incrustadas.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Todo está fijado.&lt;/strong&gt; Las versiones de Orca, OpenCode, Claude Code, OpenSpec y Node.js son argumentos de build, de modo que actualizar una herramienta es cambiar una línea y reconstruir.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Un único punto de entrada.&lt;/strong&gt; El contenedor arranca el servidor de Orca en el puerto 6768, y un volumen de trabajo conserva la salida de los agentes cuando el contenedor desaparece.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="inicio-rápido"&gt;Inicio rápido&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;docker build -t myorca-serve .
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;docker run -d --name myorca-serve -p 6768:6768 -v &lt;span class="s2"&gt;&amp;#34;&lt;/span&gt;&lt;span class="k"&gt;$(&lt;/span&gt;&lt;span class="nb"&gt;pwd&lt;/span&gt;&lt;span class="k"&gt;)&lt;/span&gt;&lt;span class="s2"&gt;/workspace:/workspace&amp;#34;&lt;/span&gt; myorca-serve
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id="lo-que-he-aprendido"&gt;Lo que he aprendido&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Trata los entornos de agentes como desechables.&lt;/strong&gt; Un contenedor da a cada experimento un punto de partida limpio y reproducible.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Fija y parametriza.&lt;/strong&gt; Estas herramientas cambian muy rápido, y los argumentos de build hacen triviales las actualizaciones y las vueltas atrás.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Mantén los datos fuera.&lt;/strong&gt; Montar el espacio de trabajo separa lo que debe sobrevivir de lo que puede reconstruirse en cualquier momento.&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>MyCopilot. SDLC apoyado en IA</title><link>https://diegosc78.github.io/es/projects/2024_mycopilot/</link><pubDate>Sun, 01 Sep 2024 00:00:00 +0000</pubDate><guid>https://diegosc78.github.io/es/projects/2024_mycopilot/</guid><description>&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Objetivo:&lt;/strong&gt; Ampliar las capacidades de las personas en el ciclo de desarrollo de software y en los servicios TI, mediante un ecosistema completo de herramientas, skills y procesos.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Descripción:&lt;/strong&gt; Definición, implantación y gestión del cambio asociadas a la adopción de distintos copilotos de IA generativa en el ciclo de desarrollo, soporte y mantenimiento de software. Implica desarrollo de componentes (pe. MCPs), también consultoría (definición y gobernanza del programa), evaluaciones tecnológicas (copilotos, modelos, herramientas, skills) y, sobre todo, gestión del cambio organizacional (formación, acompañamiento, &amp;ldquo;evangelización&amp;rdquo;, &amp;hellip;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Mi rol en el proyecto:&lt;/strong&gt; Product Manager.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tipo de proyecto:&lt;/strong&gt; gestión del cambio, consultoría, desarrollo-mantenimiento&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Estado:&lt;/strong&gt; en producción. Más de 1500 usuarios en varias compañías y países.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Magnitudes:&lt;/strong&gt; 3 copilotos. SDD. Varias aplicaciones propias con IA para el SDLC. LLM on-prem, pasarela MCP y registro de skills.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Cliente:&lt;/strong&gt; interno&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tecnologías:&lt;/strong&gt; Claude, Github Copilot, OpenCode, Cline, LiteLLM, Langfuse, MetaMCP, Skills, SkillsHub&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Entorno funcional:&lt;/strong&gt; Desarrollo, soporte y mantenimiento de software&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>

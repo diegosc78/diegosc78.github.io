@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Document Management |</title><link>https://diegosc78.github.io/tags/document-management/</link><atom:link href="https://diegosc78.github.io/tags/document-management/index.xml" rel="self" type="application/rss+xml"/><description>Document Management</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate><image><url>https://diegosc78.github.io/media/icon_hu_1d68d5a3f12fa3f3.png</url><title>Document Management</title><link>https://diegosc78.github.io/tags/document-management/</link></image><item><title>Paperless-ngx with a native document parser: a minimal overlay</title><link>https://diegosc78.github.io/blog/paperless-ngx-anydoc/</link><pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate><guid>https://diegosc78.github.io/blog/paperless-ngx-anydoc/</guid><description>&lt;p&gt;
+is my document management system. By default it relies on Apache Tika, a Java service, to read Word, Excel or PowerPoint files. I wanted fewer moving parts, so I replaced that step with a native parser and, crucially, I did it without maintaining a traditional fork.&lt;/p&gt;
+&lt;h2 id="why-an-overlay-and-not-a-fork"&gt;Why an overlay and not a fork&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;The repository does not contain Paperless-ngx.&lt;/strong&gt; It only contains my delta: new files, four small patches (about 110 lines in total) and a Makefile.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Upgrades stay cheap.&lt;/strong&gt; The Makefile downloads an official release, applies the delta, verifies it and builds the Docker image.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The footprint is deliberately minimal.&lt;/strong&gt; Only four upstream files are patched (parser registry, settings, docs and the example configuration); everything else is new or generated.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="what-the-parser-does"&gt;What the parser does&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Native extraction.&lt;/strong&gt; &lt;code&gt;AnydocDocumentParser&lt;/code&gt; reads Word, Excel, PowerPoint, OpenDocument, RTF, EPUB and PDFs with native text in-process, using Rust libraries (&lt;code&gt;anydoc&lt;/code&gt; and &lt;code&gt;pdf-inspector&lt;/code&gt;). No OCR, no Tika and no JVM involved.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Opt-in and graceful.&lt;/strong&gt; It is enabled with &lt;code&gt;PAPERLESS_ANYDOC_ENABLED=true&lt;/code&gt;. With an optional Gotenberg endpoint it also generates the PDF preview of Office files; if Gotenberg does not answer, the document is still ingested, just without preview.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Explicit limits.&lt;/strong&gt; &lt;code&gt;.eml&lt;/code&gt; files still need Tika, Office metadata is not extracted, and scanned or mixed PDFs go through the usual OCR.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="upgrading-to-a-new-upstream-release"&gt;Upgrading to a new upstream release&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;make status &lt;span class="c1"&gt;# is there a release newer than the validated one?&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;make upgrade &lt;span class="c1"&gt;# download, apply, verify and save&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;make image smoke &lt;span class="c1"&gt;# Docker image and a test inside the container&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;At the time of writing the overlay is validated against Paperless-ngx v3.6.0, and a weekly GitHub Action warns about new upstream releases and about patches that stop applying. When a patch fails, only that file is left with conflict markers, and the documentation explains what each patch is meant to do so it can be redone by hand.&lt;/p&gt;
+&lt;h2 id="what-i-learned"&gt;What I learned&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Keep the delta, not the fork.&lt;/strong&gt; A small, verified overlay is easier to maintain than a long-lived fork.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Write documentation for two kinds of readers.&lt;/strong&gt; The maintenance guide has a &amp;ldquo;if you are an LLM, go straight to the step by step&amp;rdquo; shortcut, because upgrades are meant to be runnable by an AI coding agent as well as by me.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Make failures explicit.&lt;/strong&gt; Every failure mode of the upgrade has a row in a table saying what it means and what to do.&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>

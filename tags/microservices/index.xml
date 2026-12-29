@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Microservices |</title><link>https://diegosc78.github.io/tags/microservices/</link><atom:link href="https://diegosc78.github.io/tags/microservices/index.xml" rel="self" type="application/rss+xml"/><description>Microservices</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Thu, 13 Jun 2019 00:00:00 +0000</lastBuildDate><image><url>https://diegosc78.github.io/media/icon_hu_1d68d5a3f12fa3f3.png</url><title>Microservices</title><link>https://diegosc78.github.io/tags/microservices/</link></image><item><title>Microservices DevOps with Red Hat OpenShift</title><link>https://diegosc78.github.io/publications/201906_cntg_devopsopenshift/</link><pubDate>Thu, 13 Jun 2019 00:00:00 +0000</pubDate><guid>https://diegosc78.github.io/publications/201906_cntg_devopsopenshift/</guid><description>&lt;h2 id="course-details"&gt;Course details&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Organization: Centro de Novas Tecnoloxías de Galicia (CNTG)&lt;/li&gt;
+&lt;li&gt;Date: 2019-06&lt;/li&gt;
+&lt;li&gt;Duration: 4h&lt;/li&gt;
+&lt;li&gt;Mode: in person&lt;/li&gt;
+&lt;li&gt;Certificate: available&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="syllabus"&gt;Syllabus&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Introduction to Docker, Kubernetes and OpenShift&lt;/li&gt;
+&lt;li&gt;Installation&lt;/li&gt;
+&lt;li&gt;DevOps integration with OpenShift (CI/CD)&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>

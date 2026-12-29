@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Troubleshooting |</title><link>https://diegosc78.github.io/tags/troubleshooting/</link><atom:link href="https://diegosc78.github.io/tags/troubleshooting/index.xml" rel="self" type="application/rss+xml"/><description>Troubleshooting</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Thu, 01 Apr 2021 00:00:00 +0000</lastBuildDate><image><url>https://diegosc78.github.io/media/icon_hu_1d68d5a3f12fa3f3.png</url><title>Troubleshooting</title><link>https://diegosc78.github.io/tags/troubleshooting/</link></image><item><title>docker-systools: a troubleshooting toolbox for containers and Kubernetes</title><link>https://diegosc78.github.io/blog/docker-systools/</link><pubDate>Thu, 01 Apr 2021 00:00:00 +0000</pubDate><guid>https://diegosc78.github.io/blog/docker-systools/</guid><description>&lt;p&gt;When something fails inside a cluster, the first problem is that the failing container has no tools. &lt;code&gt;docker-systools&lt;/code&gt; is the opposite of a minimal image: a comprehensive Ubuntu-based toolbox that I run next to the problem, in Docker or in a Kubernetes pod, to look at it from the inside.&lt;/p&gt;
+&lt;h2 id="what-is-inside"&gt;What is inside&lt;/h2&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th style="text-align: left"&gt;Area&lt;/th&gt;
+&lt;th style="text-align: left"&gt;Tools&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;Network clients and diagnostics&lt;/td&gt;
+&lt;td style="text-align: left"&gt;ssh, telnet, socat, netcat, ping, traceroute, mtr, nmap, whois, dig&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;Network monitoring&lt;/td&gt;
+&lt;td style="text-align: left"&gt;iftop, tcpdump, tshark, tcptrack, iperf3, ss, ethtool&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;HTTP&lt;/td&gt;
+&lt;td style="text-align: left"&gt;curl, wget, lynx, mitmproxy&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;Containers and Kubernetes&lt;/td&gt;
+&lt;td style="text-align: left"&gt;kubectl, helm, k9s, dive, skopeo, ctop&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;Database clients&lt;/td&gt;
+&lt;td style="text-align: left"&gt;mysql, psql, sqlite3, redis-cli&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;System and debugging&lt;/td&gt;
+&lt;td style="text-align: left"&gt;htop, lsof, strace, jq, openssl, vim, nano&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2 id="choose-what-to-include"&gt;Choose what to include&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Build switches.&lt;/strong&gt; Three build arguments decide whether the container and Kubernetes tools, the database clients and the version-control tools are included.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Multi-architecture.&lt;/strong&gt; It builds on the official Ubuntu image, so it works wherever that image does, ARM64 included.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="quick-start"&gt;Quick start&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;docker run -it --rm --net host ponte124/docker-systools bash
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;kubectl apply -f k8s-dksystools-deploy.yaml
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id="what-i-learned"&gt;What I learned&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;This is a tool for troubleshooting, not for production.&lt;/strong&gt; The image is neither small nor secure, and the README says so clearly: use it only if you know what you are doing.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Keep it handy.&lt;/strong&gt; Having the same tools everywhere beats installing them on each machine, in the middle of an incident.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Specialize over time.&lt;/strong&gt; For a more Kubernetes-oriented toolbox with an AI assistant, see
+.&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>

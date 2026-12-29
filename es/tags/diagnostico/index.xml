@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Diagnóstico |</title><link>https://diegosc78.github.io/es/tags/diagnostico/</link><atom:link href="https://diegosc78.github.io/es/tags/diagnostico/index.xml" rel="self" type="application/rss+xml"/><description>Diagnóstico</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>es-es</language><lastBuildDate>Thu, 01 Apr 2021 00:00:00 +0000</lastBuildDate><image><url>https://diegosc78.github.io/media/icon_hu_1d68d5a3f12fa3f3.png</url><title>Diagnóstico</title><link>https://diegosc78.github.io/es/tags/diagnostico/</link></image><item><title>docker-systools: una caja de herramientas de diagnóstico para contenedores y Kubernetes</title><link>https://diegosc78.github.io/es/blog/docker-systools/</link><pubDate>Thu, 01 Apr 2021 00:00:00 +0000</pubDate><guid>https://diegosc78.github.io/es/blog/docker-systools/</guid><description>&lt;p&gt;Cuando algo falla dentro de un clúster, el primer problema es que el contenedor que falla no tiene herramientas. &lt;code&gt;docker-systools&lt;/code&gt; es lo contrario de una imagen mínima: una caja de herramientas completa basada en Ubuntu que ejecuto junto al problema, en Docker o en un pod de Kubernetes, para mirarlo desde dentro.&lt;/p&gt;
+&lt;h2 id="qué-lleva-dentro"&gt;Qué lleva dentro&lt;/h2&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th style="text-align: left"&gt;Área&lt;/th&gt;
+&lt;th style="text-align: left"&gt;Herramientas&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;Clientes y diagnóstico de red&lt;/td&gt;
+&lt;td style="text-align: left"&gt;ssh, telnet, socat, netcat, ping, traceroute, mtr, nmap, whois, dig&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;Monitorización de red&lt;/td&gt;
+&lt;td style="text-align: left"&gt;iftop, tcpdump, tshark, tcptrack, iperf3, ss, ethtool&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;HTTP&lt;/td&gt;
+&lt;td style="text-align: left"&gt;curl, wget, lynx, mitmproxy&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;Contenedores y Kubernetes&lt;/td&gt;
+&lt;td style="text-align: left"&gt;kubectl, helm, k9s, dive, skopeo, ctop&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;Clientes de bases de datos&lt;/td&gt;
+&lt;td style="text-align: left"&gt;mysql, psql, sqlite3, redis-cli&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;Sistema y depuración&lt;/td&gt;
+&lt;td style="text-align: left"&gt;htop, lsof, strace, jq, openssl, vim, nano&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2 id="elige-qué-incluir"&gt;Elige qué incluir&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Interruptores de build.&lt;/strong&gt; Tres argumentos de construcción deciden si se incluyen las herramientas de contenedores y Kubernetes, los clientes de bases de datos y las herramientas de control de versiones.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Multi-arquitectura.&lt;/strong&gt; Se construye sobre la imagen oficial de Ubuntu, así que funciona allí donde funcione esa imagen, ARM64 incluido.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="inicio-rápido"&gt;Inicio rápido&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;docker run -it --rm --net host ponte124/docker-systools bash
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;kubectl apply -f k8s-dksystools-deploy.yaml
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id="lo-que-he-aprendido"&gt;Lo que he aprendido&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Es una herramienta para diagnosticar, no para producción.&lt;/strong&gt; La imagen ni es pequeña ni es segura, y el README lo dice con claridad: úsala solo si sabes lo que haces.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tenla a mano.&lt;/strong&gt; Tener las mismas herramientas en todas partes vale más que instalarlas en cada máquina, en mitad de una incidencia.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Especializa con el tiempo.&lt;/strong&gt; Para una caja de herramientas más orientada a Kubernetes y con asistente de IA, mira
+.&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>

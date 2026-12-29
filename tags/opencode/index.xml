@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>OpenCode |</title><link>https://diegosc78.github.io/tags/opencode/</link><atom:link href="https://diegosc78.github.io/tags/opencode/index.xml" rel="self" type="application/rss+xml"/><description>OpenCode</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Thu, 17 Sep 2026 00:00:00 +0000</lastBuildDate><image><url>https://diegosc78.github.io/media/icon_hu_1d68d5a3f12fa3f3.png</url><title>OpenCode</title><link>https://diegosc78.github.io/tags/opencode/</link></image><item><title>Orca and OpenCode in one container: a multi-agent coding server</title><link>https://diegosc78.github.io/blog/orca-opencode-server/</link><pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate><guid>https://diegosc78.github.io/blog/orca-opencode-server/</guid><description>&lt;p&gt;AI coding agents are most useful when they can be launched, supervised and thrown away easily. This repository packages
+, a multi-agent orchestrator, together with the tools it coordinates into a single container that runs anywhere Docker runs.&lt;/p&gt;
+&lt;h2 id="what-is-inside"&gt;What is inside&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Orca:&lt;/strong&gt; orchestrates several AI agents working in parallel.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;OpenCode and Claude Code:&lt;/strong&gt; the coding agents that do the work.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;OpenSpec:&lt;/strong&gt; spec-driven development, so each change starts from a written specification.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Python and Node.js:&lt;/strong&gt; to run and test the code the agents generate.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A headless desktop stack:&lt;/strong&gt; Orca is distributed as a desktop AppImage, so the image includes the X11 libraries and software rendering it needs to run without a display.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="how-it-is-built"&gt;How it is built&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;One small Dockerfile&lt;/strong&gt; on top of &lt;code&gt;python:3.14-slim&lt;/code&gt;, with a dedicated non-root user and no credentials baked in.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Everything is pinned.&lt;/strong&gt; The versions of Orca, OpenCode, Claude Code, OpenSpec and Node.js are build arguments, so bumping a tool is a one-line change and a rebuild.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A single entry point.&lt;/strong&gt; The container starts the Orca server on port 6768, and a workspace volume keeps the agents&amp;rsquo; output after the container is gone.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="quick-start"&gt;Quick start&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;docker build -t myorca-serve .
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;docker run -d --name myorca-serve -p 6768:6768 -v &lt;span class="s2"&gt;&amp;#34;&lt;/span&gt;&lt;span class="k"&gt;$(&lt;/span&gt;&lt;span class="nb"&gt;pwd&lt;/span&gt;&lt;span class="k"&gt;)&lt;/span&gt;&lt;span class="s2"&gt;/workspace:/workspace&amp;#34;&lt;/span&gt; myorca-serve
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id="what-i-learned"&gt;What I learned&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Treat agent environments as disposable.&lt;/strong&gt; A container gives each experiment a clean, reproducible starting point.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Pin and parametrize.&lt;/strong&gt; These tools move quickly, and build arguments make upgrades and rollbacks trivial.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Keep the data outside.&lt;/strong&gt; Mounting the workspace separates what must survive from what can be rebuilt at any time.&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>MyCopilot: gen AI solutions for SDLC-AI</title><link>https://diegosc78.github.io/projects/2024_mycopilot/</link><pubDate>Sun, 01 Sep 2024 00:00:00 +0000</pubDate><guid>https://diegosc78.github.io/projects/2024_mycopilot/</guid><description>&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Objective:&lt;/strong&gt; Extend people&amp;rsquo;s capabilities across the software development lifecycle and IT services through a complete ecosystem of tools, skills and processes.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Description:&lt;/strong&gt; Definition, rollout and change management for the adoption of several generative AI copilots in software development, support and maintenance. It involves developing components (e.g. MCPs), consulting (program definition and governance), technology evaluations (copilots, models, tools, skills) and, above all, organizational change management (training, coaching, &amp;ldquo;evangelization&amp;rdquo;, &amp;hellip;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;My role in the project:&lt;/strong&gt; Product Manager.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Project type:&lt;/strong&gt; change management, consulting, development and maintenance&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Status:&lt;/strong&gt; in production. 1,500+ users across several companies and countries.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Key figures:&lt;/strong&gt; 3 copilots. SDD. Several custom AI-enabled applications for the SDLC. On-prem LLM, MCP gateway and skills registry.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Client:&lt;/strong&gt; internal&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Technologies:&lt;/strong&gt; Claude, Github Copilot, OpenCode, Cline, LiteLLM, Langfuse, MetaMCP, Skills, SkillsHub&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Functional domain:&lt;/strong&gt; Software development, support and maintenance&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Multi-Arquitectura |</title><link>https://diegosc78.github.io/es/tags/multi-arquitectura/</link><atom:link href="https://diegosc78.github.io/es/tags/multi-arquitectura/index.xml" rel="self" type="application/rss+xml"/><description>Multi-Arquitectura</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>es-es</language><lastBuildDate>Fri, 02 Apr 2021 00:00:00 +0000</lastBuildDate><image><url>https://diegosc78.github.io/media/icon_hu_1d68d5a3f12fa3f3.png</url><title>Multi-Arquitectura</title><link>https://diegosc78.github.io/es/tags/multi-arquitectura/</link></image><item><title>Una imagen Docker más ligera y multi-arquitectura de Shinobi Video</title><link>https://diegosc78.github.io/es/blog/docker-shinobi/</link><pubDate>Fri, 02 Apr 2021 00:00:00 +0000</pubDate><guid>https://diegosc78.github.io/es/blog/docker-shinobi/</guid><description>&lt;p&gt;Shinobi es un sistema de videovigilancia de código abierto. Quería ejecutarlo en mi clúster Kubernetes doméstico, que mezcla placas Raspberry Pi, rock64 e Intel, y no encontré una imagen que encajara: así que construí la mía, publicada como &lt;code&gt;ponte124/shinobi&lt;/code&gt; en Docker Hub.&lt;/p&gt;
+&lt;h2 id="qué-la-diferencia"&gt;Qué la diferencia&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Multi-arquitectura.&lt;/strong&gt; Apunta a ARM64 y x86 y se construye con &lt;code&gt;buildx&lt;/code&gt; desde un Makefile sencillo.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Amigable con Docker.&lt;/strong&gt; Menos capas, comandos agrupados y una organización que aprovecha al máximo la caché de build.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Bases más nuevas.&lt;/strong&gt; En la última revisión usaba un Node.js y un Debian más recientes que la imagen oficial, para tener menos vulnerabilidades y mejor rendimiento.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Ligera.&lt;/strong&gt; Sin servidor de base de datos dentro (aportas tu propio MariaDB), sin git y con algunos ficheros inútiles eliminados para la ejecución.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Un poco menos insegura.&lt;/strong&gt; La ejecución se apoya en una imagen base endurecida y no incluye un montón de librerías ni herramientas de shell.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Plugin MQTT incluido.&lt;/strong&gt; Lo gestiona el script de inicio de la imagen.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="inicio-rápido"&gt;Inicio rápido&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;git clone https://github.com/diegosc78/docker-shinobi
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;docker-compose up -d &lt;span class="o"&gt;&amp;amp;&amp;amp;&lt;/span&gt; docker-compose logs -f
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;El primer arranque puede fallar porque la base de datos aún no está lista; espera un momento y reinicia el contenedor de Shinobi.&lt;/p&gt;
+&lt;h2 id="mantenerla-al-día"&gt;Mantenerla al día&lt;/h2&gt;
+&lt;p&gt;El repositorio guarda una breve lista de comprobación para actualizar versiones: revisar los Dockerfile oficiales, comprobar el último paquete MQTT estable, descargar, construir y probar con Docker Compose. Es un Makefile de estilo antiguo a propósito, para que cualquiera pueda reconstruir la imagen con un solo comando.&lt;/p&gt;
+&lt;h2 id="lo-que-he-aprendido"&gt;Lo que he aprendido&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Una imagen es un artefacto vivo.&lt;/strong&gt; Una lista de comprobación hace que actualizar versiones sea seguro y repetible.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Contribuye a upstream cuando puedas.&lt;/strong&gt; El objetivo nunca fue mantener un fork para siempre, sino conseguir que el proyecto oficial adopte las mejoras.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Sé honesto en el README.&lt;/strong&gt; No es una imagen óptima y se ofrece sin garantía, y decirlo desde el principio forma parte de la documentación.&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>

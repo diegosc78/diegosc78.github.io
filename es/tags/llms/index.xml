@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>LLMs |</title><link>https://diegosc78.github.io/es/tags/llms/</link><atom:link href="https://diegosc78.github.io/es/tags/llms/index.xml" rel="self" type="application/rss+xml"/><description>LLMs</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>es-es</language><lastBuildDate>Sat, 03 Oct 2026 00:00:00 +0000</lastBuildDate><image><url>https://diegosc78.github.io/media/icon_hu_1d68d5a3f12fa3f3.png</url><title>LLMs</title><link>https://diegosc78.github.io/es/tags/llms/</link></image><item><title>k8s-inspector: una caja de herramientas de depuración con asistente de IA para clústeres domésticos</title><link>https://diegosc78.github.io/es/blog/k8s-inspector/</link><pubDate>Sat, 03 Oct 2026 00:00:00 +0000</pubDate><guid>https://diegosc78.github.io/es/blog/k8s-inspector/</guid><description>&lt;p&gt;Mantener un clúster Kubernetes en casa significa ser el único operador de guardia. Esta imagen reúne en un contenedor las herramientas que más uso, añade unos scripts que eliminan pasos repetitivos y conecta
+para que un LLM ayude con el diagnóstico.&lt;/p&gt;
+&lt;h2 id="qué-lleva-dentro"&gt;Qué lleva dentro&lt;/h2&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th style="text-align: left"&gt;Herramienta&lt;/th&gt;
+&lt;th style="text-align: left"&gt;Para qué sirve&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;kubectl, helm, k9s, stern, kubectx y kubens&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Operar y explorar el clúster, seguir logs de varios pods&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;plugins de kubectl (neat, tree, df-pv, resource-capacity, lineage)&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Manifiestos limpios, jerarquía de objetos, uso de volúmenes, capacidad por nodo&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;popeye, kube-score, kubeconform y trivy config&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Informe de buenas prácticas del clúster, calidad y validación de manifiestos&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;krr (Robusta KRR)&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Recomendaciones de requests y limits calculadas a partir de métricas de Prometheus&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;holmes (HolmesGPT)&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Diagnóstico asistido por LLM usando kubectl, logs y Prometheus&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2 id="scripts-que-ahorran-tiempo"&gt;Scripts que ahorran tiempo&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;health&lt;/code&gt;:&lt;/strong&gt; un resumen rápido de nodos, consumo, pods no sanos, reinicios altos y últimos avisos.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;krr-report&lt;/code&gt; y &lt;code&gt;krr-diff&lt;/code&gt;:&lt;/strong&gt; guardan un informe de ajuste de recursos con fecha y muestran qué recomendaciones han cambiado desde el anterior.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;holmes-ask&lt;/code&gt;:&lt;/strong&gt; pregunta al clúster en lenguaje natural, por ejemplo si algún pod tiene problemas.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;pf&lt;/code&gt; y &lt;code&gt;netshoot&lt;/code&gt;:&lt;/strong&gt; un port-forward en segundo plano a Prometheus o Grafana, y un contenedor efímero de depuración de red.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="seguro-por-defecto"&gt;Seguro por defecto&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Sin credenciales en la imagen.&lt;/strong&gt; El kubeconfig se monta en solo lectura y la API key del LLM se pasa por variables de entorno.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Acceso de solo lectura recomendado.&lt;/strong&gt; El repositorio incluye un manifiesto para una cuenta de servicio de solo lectura, de modo que la caja de herramientas no pueda modificar el clúster.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Sin root.&lt;/strong&gt; El contenedor se ejecuta con un usuario sin privilegios.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="inicio-rápido"&gt;Inicio rápido&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;cp .env.example .env &lt;span class="c1"&gt;# add your LLM API key and model&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;docker compose run --rm inspector
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id="lo-que-he-aprendido"&gt;Lo que he aprendido&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Ajustar recursos es un hábito, no algo puntual.&lt;/strong&gt; Los informes con fecha y un comando de diferencias lo convierten en rutina.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Un LLM funciona mejor con las herramientas adecuadas.&lt;/strong&gt; HolmesGPT es mucho más útil cuando puede ejecutar kubectl, leer logs y consultar Prometheus.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Empaqueta tu caja de herramientas.&lt;/strong&gt; Tener las mismas herramientas en todas partes vale más que instalarlas en cada máquina.&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>Guardarraíles para LLM en CPU: Triton detrás de LiteLLM</title><link>https://diegosc78.github.io/es/blog/llm-guardrails/</link><pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate><guid>https://diegosc78.github.io/es/blog/llm-guardrails/</guid><description>&lt;p&gt;Poner una pasarela de LLM delante de los usuarios es fácil; decidir qué no debe llegar nunca al modelo es más difícil. Este proyecto es una prueba de concepto de guardarraíles para
+que corren en CPUs modestas y están diseñados para añadir solo unas pocas decenas de milisegundos a cada petición.&lt;/p&gt;
+&lt;h2 id="qué-comprueba"&gt;Qué comprueba&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Prompt injection:&lt;/strong&gt; el modelo de ProtectAI basado en DeBERTa v3, cuantizado a INT8 y exportado a ONNX.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Jailbreak:&lt;/strong&gt; heurísticas rápidas con expresiones regulares más Prompt-Guard-86M de Meta (INT8 ONNX), evaluadas en paralelo.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Contenido prohibido:&lt;/strong&gt; un modelo de embeddings MiniLM multilingüe y un índice FAISS con unos 5.700 ejemplos curados en 10 categorías (español, inglés y portugués). Es &amp;ldquo;permitir por defecto&amp;rdquo;: una petición solo se bloquea cuando su similitud con la lista negra supera un umbral.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="arquitectura"&gt;Arquitectura&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-text" data-lang="text"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Client -&amp;gt; LiteLLM proxy (custom guardrail, pre-call hook)
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; | three parallel HTTP calls
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; v
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; Triton Inference Server
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; |-- injection (DeBERTa v3, INT8)
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; |-- jailbreak (Prompt-Guard, INT8)
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; `-- forbidden (MiniLM + FAISS)
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Las tres comprobaciones se ejecutan en paralelo desde el hook previo a la llamada de un guardarraíl personalizado de LiteLLM, de modo que la latencia total es aproximadamente la del modelo más lento más la RPC. El presupuesto de diseño es de 30 a 60 ms en CPU.&lt;/p&gt;
+&lt;h2 id="decisiones-de-diseño"&gt;Decisiones de diseño&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Todo es configurable.&lt;/strong&gt; Los umbrales, activar o desactivar cada comprobación, el número de vecinos, el timeout de inferencia y la ejecución en CPU o GPU son variables de entorno.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Fail-open o fail-closed.&lt;/strong&gt; Un parámetro decide si el fallo de un modelo bloquea la petición o la deja pasar.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Las políticas son datos.&lt;/strong&gt; Las categorías, las semillas curadas y las fuentes de datos de la lista negra viven en un YAML, y el índice se reconstruye con un solo comando.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Benchmarks honestos.&lt;/strong&gt; Los objetivos de benchmark imprimen latencias p50, p95 y p99 y peticiones por segundo, con valores por defecto prudentes porque las CPUs pequeñas pueden bloquearse con mucha concurrencia.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Preparado para Kubernetes.&lt;/strong&gt; Los modelos pueden subirse a almacenamiento compatible con S3, y un chart de Helm es la siguiente iteración.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="inicio-rápido"&gt;Inicio rápido&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;make prepare &lt;span class="c1"&gt;# download the models, quantize them and build the FAISS index&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;make build &lt;span class="o"&gt;&amp;amp;&amp;amp;&lt;/span&gt; make up
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;make smoke &lt;span class="c1"&gt;# benign and malicious prompts against the three checks&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id="lo-que-he-aprendido"&gt;Lo que he aprendido&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Los modelos pequeños bastan como primera línea de defensa.&lt;/strong&gt; Los modelos INT8 cuantizados mantienen los guardarraíles asequibles sin GPU.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Permitir por defecto exige ajuste.&lt;/strong&gt; Hay que medir umbrales y categorías con tráfico real antes de aplicarlos.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Prueba la pasarela sin un LLM real.&lt;/strong&gt; Un modelo simulado hace que los benchmarks sean repetibles y gratuitos.&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>MyAssistant. Chat IA y agentes inteligentes</title><link>https://diegosc78.github.io/es/projects/2024_myassistant/</link><pubDate>Sun, 01 Sep 2024 00:00:00 +0000</pubDate><guid>https://diegosc78.github.io/es/projects/2024_myassistant/</guid><description>&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Objetivo:&lt;/strong&gt; Asistir a todos los empleados de la organización, mejorando su productividad y acceso a la información corporativa.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Descripción:&lt;/strong&gt; Diseño, desarrollo y puesta en marcha de una app de chat y sobre todo de un ecosistema de &lt;strong&gt;agentes inteligentes&lt;/strong&gt; para uso interno en la compañía, integrándose con varios sistemas y bases de datos corporativas para mejorar la productividad y la accesibilidad de la información.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Mi rol en el proyecto:&lt;/strong&gt; Product Manager.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tipo de proyecto:&lt;/strong&gt; desarrollo-mantenimiento&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Estado:&lt;/strong&gt; en producción, pero todavía en fuerte evolución. Más de 4500 usuarios en varias compañías y países.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Magnitudes:&lt;/strong&gt; más de 30 agentes y más de 20 MCPs. LLMs on-prem y cloud. Seguridad desde el diseño.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Cliente:&lt;/strong&gt; interno&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tecnologías:&lt;/strong&gt; Python, LLMs, Qdrant, Langgraph, FastAPI, Typesense, LiteLLM, Langfuse, Kubernetes, vLLM, MCP, Skills, Open WebUI&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Entorno funcional:&lt;/strong&gt; Gestión de conocimiento corporativo. Service Desk. Preventa.&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>MyCopilot. SDLC apoyado en IA</title><link>https://diegosc78.github.io/es/projects/2024_mycopilot/</link><pubDate>Sun, 01 Sep 2024 00:00:00 +0000</pubDate><guid>https://diegosc78.github.io/es/projects/2024_mycopilot/</guid><description>&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Objetivo:&lt;/strong&gt; Ampliar las capacidades de las personas en el ciclo de desarrollo de software y en los servicios TI, mediante un ecosistema completo de herramientas, skills y procesos.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Descripción:&lt;/strong&gt; Definición, implantación y gestión del cambio asociadas a la adopción de distintos copilotos de IA generativa en el ciclo de desarrollo, soporte y mantenimiento de software. Implica desarrollo de componentes (pe. MCPs), también consultoría (definición y gobernanza del programa), evaluaciones tecnológicas (copilotos, modelos, herramientas, skills) y, sobre todo, gestión del cambio organizacional (formación, acompañamiento, &amp;ldquo;evangelización&amp;rdquo;, &amp;hellip;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Mi rol en el proyecto:&lt;/strong&gt; Product Manager.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tipo de proyecto:&lt;/strong&gt; gestión del cambio, consultoría, desarrollo-mantenimiento&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Estado:&lt;/strong&gt; en producción. Más de 1500 usuarios en varias compañías y países.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Magnitudes:&lt;/strong&gt; 3 copilotos. SDD. Varias aplicaciones propias con IA para el SDLC. LLM on-prem, pasarela MCP y registro de skills.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Cliente:&lt;/strong&gt; interno&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tecnologías:&lt;/strong&gt; Claude, Github Copilot, OpenCode, Cline, LiteLLM, Langfuse, MetaMCP, Skills, SkillsHub&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Entorno funcional:&lt;/strong&gt; Desarrollo, soporte y mantenimiento de software&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>

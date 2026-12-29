@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>MCP Tools |</title><link>https://diegosc78.github.io/tags/mcp-tools/</link><atom:link href="https://diegosc78.github.io/tags/mcp-tools/index.xml" rel="self" type="application/rss+xml"/><description>MCP Tools</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Sun, 01 Sep 2024 00:00:00 +0000</lastBuildDate><image><url>https://diegosc78.github.io/media/icon_hu_1d68d5a3f12fa3f3.png</url><title>MCP Tools</title><link>https://diegosc78.github.io/tags/mcp-tools/</link></image><item><title>MyAssistant: AI chat app and agents for internal use</title><link>https://diegosc78.github.io/projects/2024_myassistant/</link><pubDate>Sun, 01 Sep 2024 00:00:00 +0000</pubDate><guid>https://diegosc78.github.io/projects/2024_myassistant/</guid><description>&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Objective:&lt;/strong&gt; Assist all employees of the organization, improving their productivity and access to corporate information.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Description:&lt;/strong&gt; Design, development and rollout of a chat app and, above all, an ecosystem of &lt;strong&gt;intelligent agents&lt;/strong&gt; for internal use within the company, integrating with several corporate systems and databases to improve productivity and the accessibility of information.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;My role in the project:&lt;/strong&gt; Product Manager.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Project type:&lt;/strong&gt; development and maintenance&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Status:&lt;/strong&gt; in production, but still evolving strongly. 4,500+ users across several companies and countries.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Key figures:&lt;/strong&gt; 30+ agents and 20+ MCPs. On-prem and cloud LLMs. Security by design.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Client:&lt;/strong&gt; internal&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Technologies:&lt;/strong&gt; Python, LLMs, Qdrant, Langgraph, FastAPI, Typesense, LiteLLM, Langfuse, Kubernetes, vLLM, MCP, Skills, Open WebUI&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Functional domain:&lt;/strong&gt; Corporate knowledge management. Service desk. Pre-sales.&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>MyCopilot: gen AI solutions for SDLC-AI</title><link>https://diegosc78.github.io/projects/2024_mycopilot/</link><pubDate>Sun, 01 Sep 2024 00:00:00 +0000</pubDate><guid>https://diegosc78.github.io/projects/2024_mycopilot/</guid><description>&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Objective:&lt;/strong&gt; Extend people&amp;rsquo;s capabilities across the software development lifecycle and IT services through a complete ecosystem of tools, skills and processes.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Description:&lt;/strong&gt; Definition, rollout and change management for the adoption of several generative AI copilots in software development, support and maintenance. It involves developing components (e.g. MCPs), consulting (program definition and governance), technology evaluations (copilots, models, tools, skills) and, above all, organizational change management (training, coaching, &amp;ldquo;evangelization&amp;rdquo;, &amp;hellip;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;My role in the project:&lt;/strong&gt; Product Manager.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Project type:&lt;/strong&gt; change management, consulting, development and maintenance&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Status:&lt;/strong&gt; in production. 1,500+ users across several companies and countries.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Key figures:&lt;/strong&gt; 3 copilots. SDD. Several custom AI-enabled applications for the SDLC. On-prem LLM, MCP gateway and skills registry.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Client:&lt;/strong&gt; internal&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Technologies:&lt;/strong&gt; Claude, Github Copilot, OpenCode, Cline, LiteLLM, Langfuse, MetaMCP, Skills, SkillsHub&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Functional domain:&lt;/strong&gt; Software development, support and maintenance&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Máquinas Virtuales |</title><link>https://diegosc78.github.io/es/tags/maquinas-virtuales/</link><atom:link href="https://diegosc78.github.io/es/tags/maquinas-virtuales/index.xml" rel="self" type="application/rss+xml"/><description>Máquinas Virtuales</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>es-es</language><lastBuildDate>Sun, 20 Mar 2016 00:00:00 +0000</lastBuildDate><image><url>https://diegosc78.github.io/media/icon_hu_1d68d5a3f12fa3f3.png</url><title>Máquinas Virtuales</title><link>https://diegosc78.github.io/es/tags/maquinas-virtuales/</link></image><item><title>Máquinas de desarrollo con Vagrant, desde 2016</title><link>https://diegosc78.github.io/es/blog/vagrantdevmachine/</link><pubDate>Sun, 20 Mar 2016 00:00:00 +0000</pubDate><guid>https://diegosc78.github.io/es/blog/vagrantdevmachine/</guid><description>&lt;p&gt;Un entorno de desarrollo que tardaba un día en prepararse es un entorno que nadie quiere reconstruir. Desde 2016 guardo como código las máquinas que uso para desarrollar: cada una es una definición de Vagrant para VirtualBox que se puede crear, aprovisionar y destruir con un solo comando.&lt;/p&gt;
+&lt;h2 id="por-qué-máquinas-desechables"&gt;Por qué máquinas desechables&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Reproducibles.&lt;/strong&gt; La máquina está definida en un &lt;code&gt;Vagrantfile&lt;/code&gt; y unos pocos scripts de aprovisionamiento, no en mi memoria.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Desechables.&lt;/strong&gt; Si se ensucia, la destruyo y la creo de nuevo.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Documentadas por construcción.&lt;/strong&gt; Los scripts son la lista de lo que está instalado.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="requisitos"&gt;Requisitos&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Vagrant&lt;/strong&gt; 2.3.4 o posterior.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;VirtualBox&lt;/strong&gt; 7.0 o posterior, con la imagen de las guest additions.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="el-ciclo-de-vida"&gt;El ciclo de vida&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;vagrant up &lt;span class="c1"&gt;# create and provision the machine&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;vagrant provision &lt;span class="c1"&gt;# re-run the provisioning scripts&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;vagrant destroy &lt;span class="c1"&gt;# throw it away&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Antes del primer arranque reviso el &lt;code&gt;Vagrantfile&lt;/code&gt; (memoria, CPUs y demás). Tras el primer arranque, reinicia la máquina y comprueba que la pantalla se redimensiona bien; si no, instala las guest additions manualmente.&lt;/p&gt;
+&lt;h2 id="máquinas-disponibles"&gt;Máquinas disponibles&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;lubuntu-empty-2024:&lt;/strong&gt; un Lubuntu básico en español con algunas herramientas, basado en Ubuntu 22.04 LTS, con escritorio gráfico. En el repositorio hay también una versión de 2026 de esta misma máquina.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;lubuntu-javadev-2019 y lubuntu-jenkins-docker-2018:&lt;/strong&gt; máquinas antiguas que ya no se mantienen, conservadas como referencia y marcadas como tales.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="lo-que-he-aprendido"&gt;Lo que he aprendido&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Marca lo que ya no se mantiene.&lt;/strong&gt; Conservar máquinas antiguas es útil mientras el README diga que se usen bajo tu responsabilidad.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Versiona todo.&lt;/strong&gt; Tener el historial desde 2016 muestra cómo evoluciona un entorno de desarrollo.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Mantén una lista corta de lo que falta.&lt;/strong&gt; El fichero de tareas pide externalizar a variables lo que se instala y eliminar aplicaciones inútiles como los juegos.&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>
