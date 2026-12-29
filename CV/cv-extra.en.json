@@ -1,0 +1,316 @@
+{
+  "_readme": "Complementary, editorial data for the CV. Facts come from JsonResume/, hugo26/ and RxResume/ (see build_cv.py); this file only adds what those do not have: wording tuned for a CV, figures to highlight, curated tech lists, selection and order. **bold** is supported in text fields.",
+
+  "lang": "en",
+
+  "ui": {
+    "contact": "Contact",
+    "skills": "Technical skills",
+    "methods": "Management & methods",
+    "languages": "Languages",
+    "certifications": "Certifications",
+    "education": "Education",
+    "interests": "Interests",
+    "experience": "Experience",
+    "earlier": "Earlier experience",
+    "projects": "Selected projects",
+    "other_projects": "Other projects & consulting",
+    "training": "Continuous learning",
+    "training_delivered": "Training delivered",
+    "present": "present",
+    "cert_id": "ID"
+  },
+
+  "headline": "Technology Strategy & Partners Manager · Program Manager",
+  "tagline": "Altia · A Coruña, Spain",
+
+  "summary": "Technology Strategy and Partners Manager at Altia (**3,000+ professionals**) and program manager with **20+ years** in IT. I lead the company's generative-AI adoption — **4,500+ users, 30+ custom agents, 20+ MCPs, 3 copilots** — set technology guidelines through tech radars, product evaluations and **100+ partner** relationships, and take part in Altia Group's Global Risks Unit. Before that I led **20+ projects end to end** — smart cities, citizen cards, e-procurement, IoT/SOA, DevOps — combining PMI and Scrum, with teams of up to 15 and projects above €1M. Pragmatic, customer-focused, always learning.",
+
+  "kpis": [
+    { "value": "4,500+", "label": "users of the corporate AI programs" },
+    { "value": "30+", "label": "custom AI agents · 20+ MCPs" },
+    { "value": "100+", "label": "technology partners managed" },
+    { "value": "20+", "label": "projects led end to end" },
+    { "value": "20+", "label": "years in IT" }
+  ],
+
+  "experience": {
+    "groups": {
+      "Altia": { "meta": "3,000+ professionals · Oleiros, A Coruña" }
+    },
+    "roles": {
+      "Technology Strategy and Partners Manager|2023": {
+        "scope": "Corporate AI adoption · Technology strategy · Partners · Product evaluation",
+        "bullets": [
+          "Lead the company's generative-AI adoption programs: **4,500+ users**, **30+ custom AI agents**, **20+ MCPs** and **3 copilots** (MyAssistant, MyCopilot).",
+          "Define the technology strategy — training, certifications, innovation and alliances — and refresh **10+ technology radars** every year to support internal decisions.",
+          "Manage relationships with **100+ technology partners**; run several product evaluations a year and keep the solutions catalog up to date.",
+          "Member of the Group Global Risks Unit: technology-linked risk mitigation strategies.",
+          "Lead internal innovation projects."
+        ]
+      },
+      "Training Manager|2012": {
+        "scope": "Global training activities for the whole company",
+        "bullets": [
+          "Coordinated **150+ training activities per year** and defined strategic training guidelines aligned with company objectives.",
+          "Implemented the corporate training platform."
+        ]
+      },
+      "Project and Program Manager|2006": {
+        "scope": "Java development & maintenance · Integration · Consulting · Implementation · Innovation",
+        "bullets": [
+          "Managed **20+ projects** over their entire lifecycle, some above **€1M**, leading teams of up to **15 people** with a high customer-satisfaction rate.",
+          "Largest programs: **Coruña Smart City** (€3.5M platform within a €11M+ program) and **depoGAP** (150+ people involved).",
+          "Advisory, pre-sales and value propositions; business developed with customers on a win-win basis.",
+          "Contributor to the corporate process model and to the implementation and certification of quality models."
+        ]
+      },
+      "Analyst-Developer, Consultant|2004": {
+        "scope": "J2EE development & maintenance · Systems strategy and security consulting",
+        "bullets": [
+          "Full-stack Java development (Hibernate, Spring, Struts, JSTL) on a large public-sector e-administration platform.",
+          "Built software to last: some of these systems have been in production for **15+ years**."
+        ]
+      }
+    },
+    "earlier": {
+      "Project Manager|2003": "Social Inclusion Plan system maintenance, gerontological clinical records, R&D&i. Software that helps vulnerable people.",
+      "Analyst-Programmer|1999": "ERP implementation consulting (textile sector), EDI integration components, web maintenance.",
+      "Programmer. Systems Technician|1998": "Intern at the Computing Center: server installation and configuration, web maintenance."
+    }
+  },
+
+  "projects": {
+    "featured": [
+      {
+        "id": "2024_myassistant",
+        "match": "MyAssistant",
+        "title": "MyAssistant — AI chat and agents for internal use",
+        "client": "Internal (Altia) · several companies and countries",
+        "blurb": "Chat application and, above all, an ecosystem of **intelligent agents** for every employee, integrated with corporate systems and databases: knowledge management, service desk and pre-sales.",
+        "bullets": [
+          "**4,500+ users**, **30+ agents** and **20+ MCPs**; on-prem and cloud LLMs, security by design."
+        ],
+        "tech": ["Python", "LangGraph", "FastAPI", "LiteLLM", "Langfuse", "vLLM", "Qdrant", "Typesense", "MCP", "Open WebUI", "Kubernetes"]
+      },
+      {
+        "id": "2024_mycopilot",
+        "match": "MyCopilot",
+        "title": "MyCopilot — generative AI for the software lifecycle",
+        "client": "Internal (Altia) · several companies and countries",
+        "blurb": "Ecosystem of tools, skills and processes that extend people across the SDLC and IT services, including organizational change management (training, coaching, evangelization).",
+        "bullets": [
+          "**1,500+ users**, **3 copilots**, SDD and several custom AI-enabled SDLC applications.",
+          "On-prem LLM, **MCP gateway** and **skills registry**."
+        ],
+        "tech": ["Claude", "GitHub Copilot", "OpenCode", "Cline", "LiteLLM", "Langfuse", "MetaMCP", "MCP", "Skills"]
+      },
+      {
+        "id": "2021_bonos",
+        "match": "social bond",
+        "title": "Social bond management system",
+        "blurb": "Emergency food aid for a local government, operated with a supermarket chain through a card.",
+        "bullets": [
+          "**Hundreds of people** benefited; less human intervention and fewer errors; social-services capacity scaled to reach more people."
+        ],
+        "tech": ["Java", "Spring Boot", "jHipster", "Angular", "PostgreSQL", "AWS", "Docker", "AKS"]
+      },
+      {
+        "id": "2020_wso2",
+        "match": "IoT and SOA platform",
+        "title": "IoT and SOA platform for the industrial sector",
+        "blurb": "Real-time event streaming, service orchestration and API publication for industrial monitoring; later support and maintenance.",
+        "bullets": [
+          "Deployed a complete **on-premise Kubernetes platform**: ESB, stream processor, message broker and API manager."
+        ],
+        "tech": ["Kubernetes", "WSO2 EI", "WSO2 Identity Server", "WSO2 Stream Processor", "WSO2 API Manager", "RabbitMQ", "MongoDB"]
+      },
+      {
+        "id": "2020_vat",
+        "match": "VAT declarations",
+        "title": "Vatify — VAT registration and declaration",
+        "blurb": "Management system for VAT declarations to European tax agencies, automated through API and RPA, following each taxpayer's calendar.",
+        "bullets": [
+          "**In production** since 2021: optimized declaration processes, **reducing human intervention and errors**; platform designed so new countries are easy to add."
+        ],
+        "tech": ["Java", "Spring Boot", "jHipster", "Angular", "Camunda (BPM)", "UiPath (RPA)", "PostgreSQL", "AWS"]
+      },
+      {
+        "id": "2018_smlug",
+        "match": "Lugo Smart City",
+        "title": "Lugo Smart City",
+        "blurb": "Program of several components: e-government (including e-tendering), GIS, smart parking, smart waste, street-lighting and water-metering efficiency.",
+        "bullets": [
+          "New **citizen portal**; citizen card upgraded with new services; several **IoT deployments** coordinated; new servers and virtualization infrastructure."
+        ],
+        "tech": ["Drupal", "GeoServer", "CKAN (open data)", "Mercurio", "Python", "PC/SC", "vSphere"]
+      },
+      {
+        "id": "2017_sistemas",
+        "match": "corporate systems",
+        "title": "Altia corporate systems and DevOps platform",
+        "blurb": "Container orchestration, CI/CD, code and dependency analysis, plus e-learning, surveys, inventory, CRM and analytics.",
+        "bullets": [
+          "**Containerization and migration to Kubernetes**; new corporate systems deployed and connected through integrations, ETLs and synchronizations."
+        ],
+        "tech": ["Kubernetes", "Docker", "Jenkins", "SonarQube", "Nexus", "Harbor", "ArgoCD", "Dependency-Track", "Keycloak", "Moodle", "SuiteCRM", "Metabase"]
+      },
+      {
+        "id": "2017_atbi",
+        "match": "dashboards, reports",
+        "title": "Business Intelligence technical assistance",
+        "client": "Industrial company (gambling sector)",
+        "blurb": "Support service for the construction and maintenance of dashboards, reports and indicators.",
+        "bullets": [],
+        "tech": ["Airflow", "NiFi", "ClickHouse", "Pentaho", "Power BI", "Superset", "Kubernetes"]
+      },
+      {
+        "id": "2015_depogap",
+        "match": "provincial asset management",
+        "title": "depoGAP — provincial asset management",
+        "blurb": "Asset management, work orders and maintenance plans, KPI dashboard, GIS, citizen portal and mobile app, plus energy-efficiency pilots in sports facilities, public buildings and homes.",
+        "bullets": [
+          "Whole project involved **150+ people**; managed the asset platform, KPI dashboards and GIS integration.",
+          "**2.5M+ georeferenced assets** loaded across 60 municipalities."
+        ],
+        "tech": ["Java", "FAMA", "ArcGIS Server", "Sofia2", "eVidens", "Liferay"]
+      },
+      {
+        "id": "2013_csc",
+        "match": "Coruña Smart City",
+        "title": "Coruña Smart City platform",
+        "blurb": "Interoperability platform, sensor network and IoT backbone, GIS, advanced visualization, BI, smart portal and open data.",
+        "bullets": [
+          "**€3.5M** project inside a **€11M+** program with **10+ pilot projects** integrated into the platform; coordinated a large multi-company team."
+        ],
+        "tech": ["Java", "Spring", "Hibernate", "Sofia2", "Oracle Service Bus", "MQTT", "ArcGIS Server", "Liferay", "eVidens"]
+      },
+      {
+        "id": "2011_mercurio",
+        "match": "Mercurio",
+        "title": "Mercurio — electronic tendering system",
+        "client": "Public administrations",
+        "blurb": "On-premise and SaaS product covering the whole tendering cycle: announcements, e-sealed bids, openings, award and contract signing.",
+        "bullets": [
+          "Large public administrations as customers; **hundreds of millions of euros** managed in tenders.",
+          "Focus on **security, auditability and legal compliance**."
+        ],
+        "tech": ["Java", "Spring", "Hibernate", "Oracle", "PKI", "TSA", "Secret sharing", "SOAP/REST"]
+      },
+      {
+        "id": "2005_millennium",
+        "match": "citizen card system",
+        "title": "Coruña Millennium Card — citizen card",
+        "blurb": "Multiservice card: electronic wallet for transport and regulated parking, payment of fees, library and sports identification.",
+        "bullets": [
+          "**200K+ cards** issued and **20M+ movements per year**; full lifecycle, including graphic and electronic personalization.",
+          "Managed the **economic clearing** among several entities."
+        ],
+        "tech": ["Java", "Hibernate", "Struts", "PC/SC", "ISO 7816 / 14443B", "Oracle", "JasperReports", "C#"]
+      }
+    ],
+
+    "other": [
+      {
+        "id": "2020_cmsmim",
+        "match": "product portal",
+        "title": "Product portal and private order-tracking area",
+        "text": "Focus on graphic design and UX.",
+        "tech": ["Drupal", "PHP", "MySQL", "HTML5/CSS3"]
+      },
+      {
+        "id": "2016_maestros",
+        "match": "financial master systems",
+        "title": "Financial master systems support",
+        "text": "Corrective and evolutive maintenance of **20+ master systems**; SLA management and reporting; drastically fewer data errors and incidents.",
+        "tech": ["Java", "Spring", "GWT", "AS400"]
+      },
+      {
+        "id": "2017_procstic",
+        "match": "TIC area management",
+        "title": "ICT management processes and request-management tool",
+        "text": "Redefined ICT processes (ITIL) and implemented a robust issue-tracking system.",
+        "tech": ["Redmine", "ITIL"]
+      },
+      {
+        "id": "2016_esb",
+        "match": "SOA platform migration",
+        "title": "ESB / SOA platform migration and support",
+        "text": "Migrated from Oracle Service Bus to WSO2; service catalog, audit flows, failover, throttling and routing.",
+        "tech": ["WSO2 ESB", "WSO2 Message Broker"]
+      },
+      {
+        "id": "2008_tclog",
+        "title": "Logroño Citizen Card",
+        "period": "2008",
+        "role": "Software Architect",
+        "text": "Contactless multiservice card with electronic wallet and top-up point management.",
+        "tech": ["Java", "Hibernate", "PC/SC", "Quartz"]
+      },
+      {
+        "id": "2004_eadmon",
+        "match": "e-administration platform",
+        "title": "Case-file management platform for public administration",
+        "text": "Evolutive maintenance of a large Java web platform: new modules and integrations.",
+        "tech": ["Java", "JSP", "SOAP", "Oracle", "Tomcat"]
+      },
+      {
+        "title": "Technology consulting",
+        "period": "2004 – 2005",
+        "role": "Systems Consultant",
+        "text": "Security audit of data and ISP networks (2004), strategic systems plan for a healthcare-emergency agency (2004) and business continuity plan for a large tourism company (2005)."
+      }
+    ]
+  },
+
+  "skills": {
+    "technical": [
+      { "from": "LLMs", "label": "Generative AI & LLMs" },
+      { "from": "Kubernetes", "label": "Kubernetes & cloud-native" },
+      { "from": "Backend Development", "label": "Backend" },
+      { "from": "Frontend Development", "label": "Frontend" },
+      { "from": "EAI-SOA", "label": "Integration & SOA" },
+      { "from": "IoT", "label": "IoT & smart cities" },
+      { "from": "Smart Cards", "label": "Smart cards" },
+      { "from": "Linux", "label": "Linux" },
+      { "from": "Project management & DevOps", "label": "DevOps & tooling" }
+    ],
+    "methods": { "from": "Project management" },
+    "soft": ["Leadership", "Communication", "Customer orientation", "Continuous improvement", "Team player", "Continuous learning"]
+  },
+
+  "training": {
+    "select": [
+      "Leaders of the Future",
+      "Google Project Management",
+      "Advanced Program in Agile",
+      "ITIL 4 Strategist",
+      "Artificial Intelligence Applied",
+      "Applied Machine Learning",
+      "Python for Data Science",
+      "Kubernetes. Automation",
+      "Microservices DevOps",
+      "Scrum Manager",
+      "Business Opportunities for the Internet",
+      "Big Data. Introduction to Spark",
+      "Design Thinking",
+      "Leadership and Management of High",
+      "Standard CMMI Appraisal",
+      "ISO 27001"
+    ]
+  },
+
+  "education_levels": {
+    "Computer Engineering": "EQF level 7 · MECES level 3",
+    "Technical Computer Engineering in Management": "EQF level 6 · MECES level 2"
+  },
+
+  "certifications": {
+    "Project Management Professional": { "id": "1296898" },
+    "BcU Certified Blockchain": { "id": "Brightest2019000571" },
+    "Scrum Master": { "id": "27540" },
+    "Neo4j Certified": { "id": "ab612bf7-0970-4362-8398-63479a9fb7e7" }
+  },
+
+  "interests_max_keywords": 3
+}

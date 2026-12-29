@@ -1,0 +1,2387 @@
+{
+  "picture": {
+    "hidden": false,
+    "fit": "cover",
+    "url": "https://diegosc78.github.io/uploads/diego-souto-catoira.jpg",
+    "size": 64,
+    "rotation": 0,
+    "aspectRatio": 1,
+    "borderRadius": 0,
+    "borderColor": "rgba(0, 0, 0, 0)",
+    "borderWidth": 0,
+    "shadowColor": "rgba(0, 0, 0, 0.5)",
+    "shadowWidth": 0
+  },
+  "basics": {
+    "name": "Diego Souto Catoira",
+    "headline": "Technology Strategy and Partners Manager. Program Manager",
+    "email": "diego.souto@gmail.com",
+    "phone": "+34 654598409",
+    "location": "Arteixo, 15141, A Coruña, ES",
+    "website": {
+      "url": "https://diegosc78.github.io",
+      "label": ""
+    },
+    "customFields": []
+  },
+  "summary": {
+    "title": "Summary",
+    "icon": "",
+    "columns": 1,
+    "hidden": false,
+    "showHeading": true,
+    "keepTogether": false,
+    "startOnNewPage": false,
+    "content": "Experienced Program Manager at Altia with a proven track record in diverse projects including consulting, software development, system implementation, and support-maintenance. Currently, I focus on advising, pre-sales, and developing value propositions. I actively contribute to internal company improvement processes, spanning quality, technology, and strategy. I also collaborate transversally within Altia Group's Global Risks Unit and serve as Technology Strategy and Partners Manager within Altia's Technology Directorate. My current focus is put on AI adoption with +4500 users, +30 agents and +20 MCPs. I am committed to continuous learning and strive to instill values of professionalism, responsibility, and dedication to excellence in my teams."
+  },
+  "sections": {
+    "profiles": {
+      "title": "Profiles",
+      "icon": "",
+      "columns": 1,
+      "hidden": false,
+      "showHeading": true,
+      "keepTogether": false,
+      "startOnNewPage": false,
+      "items": [
+        {
+          "id": "yagoemwg1m9v537d68andfw3",
+          "hidden": false,
+          "icon": "linkedin",
+          "iconColor": "",
+          "network": "LinkedIn",
+          "username": "diegosouto",
+          "website": {
+            "url": "https://www.linkedin.com/in/diegosouto",
+            "label": "",
+            "inlineLink": false
+          }
+        },
+        {
+          "id": "pl2505rb85sifhr3c68rftpz",
+          "hidden": false,
+          "icon": "github",
+          "iconColor": "",
+          "network": "GitHub",
+          "username": "diegosc78",
+          "website": {
+            "url": "https://github.com/diegosc78",
+            "label": "",
+            "inlineLink": false
+          }
+        },
+        {
+          "id": "xtzldhiih8uaeimmswcqwd1m",
+          "hidden": false,
+          "icon": "docker",
+          "iconColor": "",
+          "network": "DockerHub",
+          "username": "ponte124",
+          "website": {
+            "url": "https://hub.docker.com/u/ponte124",
+            "label": "",
+            "inlineLink": false
+          }
+        }
+      ]
+    },
+    "experience": {
+      "title": "Experience",
+      "icon": "",
+      "columns": 1,
+      "hidden": false,
+      "showHeading": true,
+      "keepTogether": false,
+      "startOnNewPage": false,
+      "items": [
+        {
+          "id": "jw79d0bcdzz2lsec4wywjxs8",
+          "hidden": false,
+          "company": "Altia",
+          "companyDescription": "",
+          "position": "Technology Strategy and Partners Manager",
+          "location": "Oleiros",
+          "period": "2023 – Present",
+          "dates": {
+            "start": "2023",
+            "end": null,
+            "present": true
+          },
+          "website": {
+            "url": "https://www.altia.es",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "<ul><li><p>Corporate AI adoption leadership</p></li><li><p>Group Global Risks Unit member</p></li><li><p>Technology observatory and definition of the company's technology strategy</p></li><li><p>Management of partner relationships</p></li><li><p>Leadership of internal product evaluation team</p></li></ul>",
+          "roles": []
+        },
+        {
+          "id": "c7x8zje3upd6jxuvi0vzb1s9",
+          "hidden": false,
+          "company": "Altia",
+          "companyDescription": "",
+          "position": "Project and Program Manager",
+          "location": "Oleiros",
+          "period": "2006 – Present",
+          "dates": {
+            "start": "2006",
+            "end": null,
+            "present": true
+          },
+          "website": {
+            "url": "https://www.altia.es",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "<ul><li><p>Management of development and maintenance projects, primarily in Java technologies </p></li><li><p>Management of system integration projects </p></li><li><p>Management of consulting projects </p></li><li><p>Management of solution implementation projects </p></li><li><p>Leadership of innovation projects </p></li><li><p>Collaboration in the evolution of the corporate process model </p></li><li><p>Collaboration in the implementation and certification of quality models</p></li></ul>",
+          "roles": []
+        },
+        {
+          "id": "k8kdwzzkqxewqipcyj8bziy9",
+          "hidden": false,
+          "company": "Altia",
+          "companyDescription": "",
+          "position": "Training Manager",
+          "location": "A Coruña",
+          "period": "2012 – 2017",
+          "dates": {
+            "start": "2012",
+            "end": "2017",
+            "present": false
+          },
+          "website": {
+            "url": "https://www.altia.es",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "<ul><li><p>Coordination of global training activities for the company </p></li><li><p>Collaboration in defining strategic training guidelines</p></li></ul>",
+          "roles": []
+        },
+        {
+          "id": "q7w8lirjpmg0wst9ikrww9ha",
+          "hidden": false,
+          "company": "Altia",
+          "companyDescription": "",
+          "position": "Analyst-Developer, Consultant",
+          "location": "A Coruña",
+          "period": "2004 – 2006",
+          "dates": {
+            "start": "2004",
+            "end": "2006",
+            "present": false
+          },
+          "website": {
+            "url": "https://www.altia.es",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "<ul><li><p>Development and maintenance projects for J2EE technology applications. </p></li><li><p>Strategic systems and security consulting</p></li></ul>",
+          "roles": []
+        },
+        {
+          "id": "djr7zofjqk1y4oh7sp3gp1wp",
+          "hidden": false,
+          "company": "GIG & La Milagrosa Gerontological Center",
+          "companyDescription": "",
+          "position": "Project Manager",
+          "location": "",
+          "period": "2003 – 2004",
+          "dates": {
+            "start": "2003",
+            "end": "2004",
+            "present": false
+          },
+          "website": {
+            "url": "https://investigacion.udc.es/es/Research/Details/G00083",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "<ul><li><p>Led maintenance project for the Galician Social Inclusion Plan management system </p></li><li><p>Collaborated in R&amp;D&amp;i projects </p></li><li><p>Led development project for gerontological clinical record management</p></li></ul>",
+          "roles": []
+        },
+        {
+          "id": "k6441cwbtkqquqzpas6csf3b",
+          "hidden": false,
+          "company": "Level Telecom",
+          "companyDescription": "",
+          "position": "Analyst-Programmer",
+          "location": "Santiago de Compostela",
+          "period": "1999 – 2000",
+          "dates": {
+            "start": "1999",
+            "end": "2000",
+            "present": false
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "<ul><li><p>Consulting for ERP implementation in the textile sector</p></li><li><p>Development of EDI integration components</p></li><li><p>Web maintenance</p></li></ul>",
+          "roles": []
+        },
+        {
+          "id": "o0lpve5khwpr3yn2304p9s3z",
+          "hidden": false,
+          "company": "A Coruña University",
+          "companyDescription": "",
+          "position": "Programmer. Systems Technician",
+          "location": "A Coruña",
+          "period": "1998 – 2002",
+          "dates": {
+            "start": "1998",
+            "end": "2002",
+            "present": false
+          },
+          "website": {
+            "url": "https://udc.es",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "<p>Intern at the University's Computing Center and IT department: </p><ul><li><p>Server installation and configuration </p></li><li><p>Web maintenance</p></li></ul>",
+          "roles": []
+        }
+      ]
+    },
+    "education": {
+      "title": "Education",
+      "icon": "",
+      "columns": 1,
+      "hidden": false,
+      "showHeading": true,
+      "keepTogether": false,
+      "startOnNewPage": false,
+      "items": [
+        {
+          "id": "hbabx2mz0j6fi1qusdt6baft",
+          "hidden": false,
+          "school": "University of A Coruña",
+          "degree": "Engineer",
+          "area": "Computer Engineering",
+          "grade": "",
+          "location": "",
+          "period": "2000-10-01 - 2003-06-30",
+          "dates": {
+            "start": "2000-10",
+            "end": "2003-06",
+            "present": false,
+            "raw": "2000-10-01 - 2003-06-30"
+          },
+          "website": {
+            "url": "https://udc.es",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "<p>Final project about design of an ERP middleware</p>"
+        },
+        {
+          "id": "wux1zjudbtzezx5szcywmm6e",
+          "hidden": false,
+          "school": "University of A Coruña",
+          "degree": "Technical Engineer",
+          "area": "Technical Computer Engineering in Management",
+          "grade": "",
+          "location": "",
+          "period": "1996-10-01 - 1999-06-30",
+          "dates": {
+            "start": "1996-10",
+            "end": "1999-06",
+            "present": false,
+            "raw": "1996-10-01 - 1999-06-30"
+          },
+          "website": {
+            "url": "https://udc.es",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "<p>Final project about algorithm complexity automatic calculation</p>"
+        }
+      ]
+    },
+    "projects": {
+      "title": "Projects",
+      "icon": "",
+      "columns": 1,
+      "hidden": false,
+      "showHeading": true,
+      "keepTogether": false,
+      "startOnNewPage": false,
+      "items": [
+        {
+          "id": "n56gpdlvy04f6gok3vs1000",
+          "hidden": false,
+          "name": "MyAssistant: AI Chat app and agents for internal use",
+          "period": "2024 – Present",
+          "dates": {
+            "start": "2024",
+            "end": null,
+            "present": true
+          },
+          "website": {
+            "url": "https://myassistant.altia.es",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "<p>+4500 users in several companies and countries</p><p>+30 agents. +20 MCPs</p><p>On-prem &amp; cloud LLMs. Security from design</p>"
+        },
+        {
+          "id": "n56gpdlvy04f6gok3vs1017",
+          "hidden": false,
+          "name": "MyCopilot: gen AI solutions for SDLC-AI",
+          "period": "2024 – Present",
+          "dates": {
+            "start": "2024",
+            "end": null,
+            "present": true
+          },
+          "website": {
+            "url": "https://llmproxy.altia.es",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "<p>+1500 users in several companies and countries</p><p>3 copilots. SDD. Several custom AI-enabled applications for SDLC</p><p>On-prem LLM, MCP gateway. Also skills registry</p>"
+        },
+        {
+          "id": "n56gpdlvy04f6gok3vs1001",
+          "hidden": false,
+          "name": "Development and implementation of a social bond management system.",
+          "period": "2021 – 2023",
+          "dates": {
+            "start": "2021",
+            "end": "2023",
+            "present": false
+          },
+          "website": {
+            "url": "https://www.altia.es",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "<p>Hundreds of people benefited from the system</p><p></p><p>Reduced human intervention and errors</p><p>Upscaling social services capacity for helping more people</p>"
+        },
+        {
+          "id": "n56gpdlvy04f6gok3vs1002",
+          "hidden": false,
+          "name": "Development of the Lugo Smart City initiative.",
+          "period": "2018 – 2021",
+          "dates": {
+            "start": "2018",
+            "end": "2021",
+            "present": false
+          },
+          "website": {
+            "url": "https://www.altia.es",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "<p>Implemented a new citizen portal.</p><p>Upgraded the citizen card system to include new services.</p><p>Coordinated several IoT system deployments.</p><p>Deployed new servers and virtualization infrastructure.</p>"
+        },
+        {
+          "id": "n56gpdlvy04f6gok3vs1003",
+          "hidden": false,
+          "name": "Consulting for improving TIC area management processes and implementing a request management tool.",
+          "period": "2017 – 2018",
+          "dates": {
+            "start": "2017",
+            "end": "2018",
+            "present": false
+          },
+          "website": {
+            "url": "https://www.altia.es",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "<p>Redefined IT processes for better efficiency</p><p>Implemented a robust issue tracking system</p>"
+        },
+        {
+          "id": "n56gpdlvy04f6gok3vs1004",
+          "hidden": false,
+          "name": "Technical support service in the construction and maintenance of dashboards, reports and indicators.",
+          "period": "2017 – 2025",
+          "dates": {
+            "start": "2017",
+            "end": "2025",
+            "present": false
+          },
+          "website": {
+            "url": "https://www.altia.es",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": ""
+        },
+        {
+          "id": "n56gpdlvy04f6gok3vs1005",
+          "hidden": false,
+          "name": "Technology consulting for the security audit of the data network and ISP network.",
+          "period": "2004",
+          "dates": {
+            "start": "2004",
+            "end": null,
+            "present": false
+          },
+          "website": {
+            "url": "https://www.altia.es",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "Detected several security issues for fixing"
+        },
+        {
+          "id": "n56gpdlvy04f6gok3vs1006",
+          "hidden": false,
+          "name": "Support-maintenance service for multiple financial master systems.",
+          "period": "2017 – 2018",
+          "dates": {
+            "start": "2017",
+            "end": "2018",
+            "present": false
+          },
+          "website": {
+            "url": "https://www.altia.es",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "<p>Leading corrective and evolutive maintenance for more than 20 master systems.</p><p>SLA management and reporting.</p><p>Drastically reduced data errors and incidents.</p><p>Service improvement through process industrialization.</p>"
+        },
+        {
+          "id": "n56gpdlvy04f6gok3vs1007",
+          "hidden": false,
+          "name": "SOA platform migration and support-maintenance.",
+          "period": "2016 – 2017",
+          "dates": {
+            "start": "2016",
+            "end": "2017",
+            "present": false
+          },
+          "website": {
+            "url": "https://www.altia.es",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "<p>Successfully migrated from Oracle Service Bus to WSO2.</p><p>Service catalog management.</p><p>Deployed new services for several consumer systems.</p>"
+        },
+        {
+          "id": "n56gpdlvy04f6gok3vs1008",
+          "hidden": false,
+          "name": "Support-maintenance of several corporate systems.",
+          "period": "2017 – 2021",
+          "dates": {
+            "start": "2017",
+            "end": "2021",
+            "present": false
+          },
+          "website": {
+            "url": "https://www.altia.es",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "<p>Containerization. Migration to kubernetes.</p><p>Deploying and configuring new corporate systems.</p><p>Connected multiple systems through integrations, ETLs, synchronizations,....</p>"
+        },
+        {
+          "id": "n56gpdlvy04f6gok3vs1009",
+          "hidden": false,
+          "name": "Development, layout and integrations of product portal and private area for order tracking.",
+          "period": "2020 – 2021",
+          "dates": {
+            "start": "2020",
+            "end": "2021",
+            "present": false
+          },
+          "website": {
+            "url": "https://www.altia.es",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "<p>Focus on Graphic Design and UX</p>"
+        },
+        {
+          "id": "n56gpdlvy04f6gok3vs1010",
+          "hidden": false,
+          "name": "Development and implementation of the platform for Coruña Smart City.",
+          "period": "2013 – 2015",
+          "dates": {
+            "start": "2013",
+            "end": "2015",
+            "present": false
+          },
+          "website": {
+            "url": "https://www.altia.es",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "<p>A 3.5M€ project, included in a +11M€ program with more than 10 pilot projects integrated into platform.</p><p>Coordinated a big team of several companies integrating the platform components.</p>"
+        },
+        {
+          "id": "n56gpdlvy04f6gok3vs1011",
+          "hidden": false,
+          "name": "Development-maintenance of a e-administration platform for public sector",
+          "period": "2004 – 2005",
+          "dates": {
+            "start": "2004",
+            "end": "2005",
+            "present": false
+          },
+          "website": {
+            "url": "https://www.altia.es",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "Designed and implemented new modules and integrations"
+        },
+        {
+          "id": "n56gpdlvy04f6gok3vs1012",
+          "hidden": false,
+          "name": "Development and implementation of a provincial asset management platform.",
+          "period": "2015 – 2016",
+          "dates": {
+            "start": "2015",
+            "end": "2016",
+            "present": false
+          },
+          "website": {
+            "url": "https://www.altia.es",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "<p>Whole project involved more than 150 people. I was project manager of asset management platform, KPIs dashboards and GIS integration.</p><p>Loaded more than 2.5M georeferenced assets.</p>"
+        },
+        {
+          "id": "n56gpdlvy04f6gok3vs1013",
+          "hidden": false,
+          "name": "Development of a management system for VAT declarations to European tax agencies.",
+          "period": "2020 – 2021",
+          "dates": {
+            "start": "2020",
+            "end": "2021",
+            "present": false
+          },
+          "website": {
+            "url": "https://www.altia.es",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "<p>Automated VAT declarations process</p><p>Reduced human intervention and errors</p>"
+        },
+        {
+          "id": "n56gpdlvy04f6gok3vs1014",
+          "hidden": false,
+          "name": "Evolution of the Mercurio electronic tendering system. Support for the process of publishing announcements, invitations, presentation of offers (including electronic sealing and sealing), management of openings by contracting tables, award, contract signing, contractor registration, etc. It is a product deployed on-premise and on-cloud (SaaS).",
+          "period": "2011 – 2015",
+          "dates": {
+            "start": "2011",
+            "end": "2015",
+            "present": false
+          },
+          "website": {
+            "url": "https://www.altia.es",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "<p>Big public administrations as customers.</p><p>Hundreds of millions of euros managed in tenders.</p><p>Focus in security, auditability and legal compliance.</p>"
+        },
+        {
+          "id": "n56gpdlvy04f6gok3vs1015",
+          "hidden": false,
+          "name": "Development and implementation of a citizen card system. A multiservice system with more than 200,000 cards including electronic wallet services for transport, ORA, payment of fees, identification in libraries, in sports, ... covering the entire life cycle of the cards.",
+          "period": "2005 – 2010",
+          "dates": {
+            "start": "2005",
+            "end": "2010",
+            "present": false
+          },
+          "website": {
+            "url": "https://www.altia.es",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "<p>More than 200K cards issued.</p><p>More than 20M movements per year.</p><p>Full life cycle management including graphic and electronic personalization.</p><p>Managed economic intercompensation among several entities.</p>"
+        },
+        {
+          "id": "n56gpdlvy04f6gok3vs1016",
+          "hidden": false,
+          "name": "Implementation and subsequent support-maintenance of an IoT and SOA platform for the industrial sector facilitating streaming and real-time event processing as well as service orchestration and API publication.",
+          "period": "2020 – 2022",
+          "dates": {
+            "start": "2020",
+            "end": "2022",
+            "present": false
+          },
+          "website": {
+            "url": "https://www.altia.es",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "Deployed a full on-premise kubernetes platform, including ESB, Stream Processor, Message Broker, API Manager, ..."
+        }
+      ]
+    },
+    "skills": {
+      "title": "Skills",
+      "icon": "",
+      "columns": 1,
+      "hidden": false,
+      "showHeading": true,
+      "keepTogether": false,
+      "startOnNewPage": false,
+      "items": [
+        {
+          "id": "vklyj6b24xd3mejsllkt58zf",
+          "hidden": true,
+          "icon": "",
+          "iconColor": "",
+          "name": "TECHNICAL SKILLS",
+          "proficiency": "",
+          "level": 1,
+          "keywords": []
+        },
+        {
+          "id": "ahpwur3lj1viahwlezx8daez",
+          "hidden": false,
+          "icon": "",
+          "iconColor": "",
+          "name": "Kubernetes",
+          "proficiency": "",
+          "level": 4,
+          "keywords": [
+            "Kubeadm",
+            "Helm",
+            "Harbor",
+            "Prometheus",
+            "MetalLB",
+            "Bare-Metal"
+          ]
+        },
+        {
+          "id": "rwl371vwalwvau8ov5rjz8zc",
+          "hidden": false,
+          "icon": "",
+          "iconColor": "",
+          "name": "Linux",
+          "proficiency": "",
+          "level": 4,
+          "keywords": [
+            "Debian/Ubuntu",
+            "Bash Scripting",
+            "Services",
+            "SysAdmin"
+          ]
+        },
+        {
+          "id": "dld3wg3awlgohhpqd07ap9we",
+          "hidden": false,
+          "icon": "",
+          "iconColor": "",
+          "name": "LLMs",
+          "proficiency": "",
+          "level": 3,
+          "keywords": [
+            "OpenAI API",
+            "RAG",
+            "Langgraph",
+            "LiteLLM",
+            "Langfuse",
+            "vLLM",
+            "Harness Engineering",
+            "Open WebUI",
+            "Hermes",
+            "OpenCode",
+            "OpenSpec",
+            "Typesense",
+            "MCP",
+            "Qdrant"
+          ]
+        },
+        {
+          "id": "gmphq8woovowm8e0n7a5fcmq",
+          "hidden": false,
+          "icon": "",
+          "iconColor": "",
+          "name": "IoT",
+          "proficiency": "",
+          "level": 4,
+          "keywords": [
+            "Smart City Platform",
+            "Mashups",
+            "OpenData",
+            "GIS",
+            "ZWave",
+            "IoT Gateways/Nodes"
+          ]
+        },
+        {
+          "id": "azxucrjvp1mdzqjlvh3bs56d",
+          "hidden": false,
+          "icon": "",
+          "iconColor": "",
+          "name": "EAI-SOA",
+          "proficiency": "",
+          "level": 3,
+          "keywords": [
+            "ESB",
+            "Message Brokers",
+            "API Management",
+            "Microservices",
+            "Event-Driven Architecture"
+          ]
+        },
+        {
+          "id": "nkb8z9f4zx9rciagjeidg3zh",
+          "hidden": false,
+          "icon": "",
+          "iconColor": "",
+          "name": "Backend Development",
+          "proficiency": "",
+          "level": 3,
+          "keywords": [
+            "Java",
+            "Hibernate",
+            "Spring/Spring Boot",
+            "Maven",
+            "JPA",
+            "Node.js",
+            "Express.js",
+            "Python",
+            "FastAPI"
+          ]
+        },
+        {
+          "id": "bu7rge1jzjylrdv0op0okovb",
+          "hidden": false,
+          "icon": "",
+          "iconColor": "",
+          "name": "Frontend Development",
+          "proficiency": "",
+          "level": 2,
+          "keywords": [
+            "HTML",
+            "CSS",
+            "Javascript",
+            "JSP/Servlets/JSTL",
+            "Struts"
+          ]
+        },
+        {
+          "id": "lf5hxqpydve66c5g1j8oz10r",
+          "hidden": false,
+          "icon": "",
+          "iconColor": "",
+          "name": "Smart Cards",
+          "proficiency": "",
+          "level": 3,
+          "keywords": [
+            "PC/SC",
+            "APDUs",
+            "PKI"
+          ]
+        },
+        {
+          "id": "jbah0pvnlwmqlpspea69kx84",
+          "hidden": false,
+          "icon": "",
+          "iconColor": "",
+          "name": "Project management & DevOps",
+          "proficiency": "",
+          "level": 4,
+          "keywords": [
+            "Redmine",
+            "JIRA",
+            "Microsoft Project",
+            "Jenkins",
+            "Sonarqube",
+            "ArgoCD",
+            "Nexus Repository",
+            "Dependency-track",
+            "Git",
+            "SVN"
+          ]
+        },
+        {
+          "id": "umoytvwsnkcjrewzdiral551",
+          "hidden": true,
+          "icon": "",
+          "iconColor": "",
+          "name": "SOFT SKILLS",
+          "proficiency": "",
+          "level": 1,
+          "keywords": []
+        },
+        {
+          "id": "c9ztttk9lj9qmcjodg75adzu",
+          "hidden": false,
+          "icon": "",
+          "iconColor": "",
+          "name": "Organization",
+          "proficiency": "",
+          "level": 4,
+          "keywords": [
+            "Prioritized planning",
+            "Team management"
+          ]
+        },
+        {
+          "id": "x3ophzycfavsg4p12lc0ajui",
+          "hidden": false,
+          "icon": "",
+          "iconColor": "",
+          "name": "Communication",
+          "proficiency": "",
+          "level": 4,
+          "keywords": [
+            "Assessment",
+            "Assertive listening",
+            "Power selling",
+            "Negotiation",
+            "Teaching skills"
+          ]
+        },
+        {
+          "id": "z4tgzhumxjenpv7rjaapunsm",
+          "hidden": false,
+          "icon": "",
+          "iconColor": "",
+          "name": "Leadership",
+          "proficiency": "",
+          "level": 4,
+          "keywords": [
+            "Motivation. Passion",
+            "Example setting",
+            "Consensus building",
+            "Decision making",
+            "Hiring & Performance Reviews",
+            "Mentoring"
+          ]
+        },
+        {
+          "id": "ercaewg5ss8obzjcx6pppoz0",
+          "hidden": false,
+          "icon": "",
+          "iconColor": "",
+          "name": "Project management",
+          "proficiency": "",
+          "level": 4,
+          "keywords": [
+            "SCRUM: PO, SM",
+            "PMP",
+            "ITIL",
+            "CMMI",
+            "Product Manager",
+            "Roadmap Planning & Delivery"
+          ]
+        },
+        {
+          "id": "ianm3znopyfbabkmnilubant",
+          "hidden": false,
+          "icon": "",
+          "iconColor": "",
+          "name": "Proactivity",
+          "proficiency": "",
+          "level": 4,
+          "keywords": [
+            "Proactive planning",
+            "Anticipating needs",
+            "Taking initiative",
+            "Risk management"
+          ]
+        },
+        {
+          "id": "funqmzo044g9jilmxhzf9tun",
+          "hidden": false,
+          "icon": "",
+          "iconColor": "",
+          "name": "Continuous Improvement",
+          "proficiency": "",
+          "level": 4,
+          "keywords": [
+            "PDCA",
+            "Lean",
+            "Teamplating",
+            "Process Industrialization",
+            "Automation"
+          ]
+        },
+        {
+          "id": "jbhrvstxme8brvhjh4xoi0sx",
+          "hidden": false,
+          "icon": "",
+          "iconColor": "",
+          "name": "Customer Orientation",
+          "proficiency": "",
+          "level": 4,
+          "keywords": [
+            "Empathy",
+            "Customer needs assessment",
+            "Business development",
+            "User experience",
+            "Service design",
+            "SLA management"
+          ]
+        },
+        {
+          "id": "ec7vrpz91pelyv79aa83oogd",
+          "hidden": false,
+          "icon": "",
+          "iconColor": "",
+          "name": "Team Player",
+          "proficiency": "",
+          "level": 4,
+          "keywords": [
+            "Altruism",
+            "Collaboration",
+            "Adaptability"
+          ]
+        },
+        {
+          "id": "gm8hbkwuww8kjkb8gorbhf8q",
+          "hidden": false,
+          "icon": "",
+          "iconColor": "",
+          "name": "Continuous Learning",
+          "proficiency": "",
+          "level": 5,
+          "keywords": [
+            "Self-directed learning",
+            "Adaptability",
+            "Curiosity",
+            "Perseverance",
+            "Growth mindset"
+          ]
+        }
+      ],
+      "keywordLayout": "inline",
+      "layout": "default"
+    },
+    "languages": {
+      "title": "Languages",
+      "icon": "",
+      "columns": 1,
+      "hidden": false,
+      "showHeading": true,
+      "keepTogether": false,
+      "startOnNewPage": false,
+      "items": [
+        {
+          "id": "qdrgthpixxqyhp2y6fbl0e0l",
+          "hidden": false,
+          "language": "Spanish",
+          "fluency": "Native",
+          "level": 5
+        },
+        {
+          "id": "jyy91ou0nldoyjom1k486gp7",
+          "hidden": false,
+          "language": "English",
+          "fluency": "B2",
+          "level": 3
+        }
+      ]
+    },
+    "interests": {
+      "title": "Interests",
+      "icon": "",
+      "columns": 1,
+      "hidden": false,
+      "showHeading": true,
+      "keepTogether": false,
+      "startOnNewPage": false,
+      "items": [
+        {
+          "id": "q90dvcr0udz1pvoll1x4dvie",
+          "hidden": false,
+          "icon": "",
+          "iconColor": "",
+          "name": "Travel",
+          "keywords": [
+            "Backpacking",
+            "Nature exploration",
+            "Photography"
+          ]
+        },
+        {
+          "id": "f4o5x3id5odr7a4u1vfrnr5r",
+          "hidden": false,
+          "icon": "",
+          "iconColor": "",
+          "name": "LLMs",
+          "keywords": [
+            "AI Agentic Coding",
+            "OSS Models",
+            "Agentic Architectures",
+            "Autonomous Agents"
+          ]
+        },
+        {
+          "id": "kfqucqgmx1bne6k7r8nkks6o",
+          "hidden": false,
+          "icon": "",
+          "iconColor": "",
+          "name": "Domotics. Home Automation",
+          "keywords": [
+            "Openhab",
+            "ESP32",
+            "Z-Wave",
+            "SBCs",
+            "Raspberry Pi",
+            "Shinobi CCTV",
+            "Mqttwarn",
+            "AlarmServer"
+          ]
+        },
+        {
+          "id": "zj2ich2qvd3bfzunf10pyu6r",
+          "hidden": false,
+          "icon": "",
+          "iconColor": "",
+          "name": "Homelabs",
+          "keywords": [
+            "Kubernetes",
+            "Helm",
+            "Self-hosted OSS",
+            "Proxmox"
+          ]
+        },
+        {
+          "id": "oh3u6mrksbg29o5zv9a1qdwa",
+          "hidden": false,
+          "icon": "",
+          "iconColor": "",
+          "name": "IaC. CI/CD. Automation",
+          "keywords": [
+            "Docker",
+            "Ansible",
+            "Terraform",
+            "Jenkins",
+            "Sonarqube",
+            "Airflow",
+            "Forgejo/Github",
+            "ArgoCD"
+          ]
+        }
+      ]
+    },
+    "awards": {
+      "title": "Awards",
+      "icon": "",
+      "columns": 1,
+      "hidden": false,
+      "showHeading": true,
+      "keepTogether": false,
+      "startOnNewPage": false,
+      "items": [
+        {
+          "id": "qiaxvzx731q7id9ss2euwapx",
+          "hidden": false,
+          "title": "IT Tech Engineering Student prize 1999",
+          "awarder": "A Coruña University",
+          "date": "June 1999",
+          "dates": {
+            "start": "1999-06",
+            "end": null,
+            "present": false
+          },
+          "website": {
+            "url": "https://udc.es",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": ""
+        }
+      ]
+    },
+    "certifications": {
+      "title": "Certifications",
+      "icon": "",
+      "columns": 1,
+      "hidden": false,
+      "showHeading": true,
+      "keepTogether": false,
+      "startOnNewPage": false,
+      "items": [
+        {
+          "id": "nk6jnbnmslwqf4t0w8mlarlg",
+          "hidden": false,
+          "title": "Neo4j Certified Professional",
+          "issuer": "Neo4j",
+          "date": "2025",
+          "dates": {
+            "start": "2025",
+            "end": null,
+            "present": false
+          },
+          "website": {
+            "url": "https://graphacademy.neo4j.com/c/ab612bf7-0970-4362-8398-63479a9fb7e7/",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "Cypher Queries\nGraph Data Modeling\nData Loading\nGraph Use Cases"
+        },
+        {
+          "id": "n9ldve9idwm5kgco3l2t7e3i",
+          "hidden": false,
+          "title": "Stratio Augmented Data Fabric Basics Certification",
+          "issuer": "Stratio",
+          "date": "2023",
+          "dates": {
+            "start": "2023",
+            "end": null,
+            "present": false
+          },
+          "website": {
+            "url": "https://training.stratio.com/admin/tool/lp/plan.php?id=8826",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "Platform Stratio\nAugmented Data Governance\nRocket analytical environment"
+        },
+        {
+          "id": "kgdcetypz7e3uwy0ey7fjme7",
+          "hidden": false,
+          "title": "BcU Certified Blockchain Ethereum Professional (CBEP)",
+          "issuer": "Blockchain United",
+          "date": "2019",
+          "dates": {
+            "start": "2019",
+            "end": null,
+            "present": false
+          },
+          "website": {
+            "url": "https://www.youracclaim.com/badges/c8d175ad-1698-4d0d-83c8-2d1d950e7277/public_url",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "Blockchain Smart contracts Working with the Ethereum platform\nDevelopment of DApps\nTokenomics"
+        },
+        {
+          "id": "px4l7i4a3xn0b1jcp671fpe8",
+          "hidden": false,
+          "title": "Scrum Master",
+          "issuer": "ScrumManager",
+          "date": "2019",
+          "dates": {
+            "start": "2019",
+            "end": null,
+            "present": false
+          },
+          "website": {
+            "url": "https://scrummanager.com/index.php/es/perfil-publico?id=27540",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "Expert level"
+        },
+        {
+          "id": "n5xebvx2bfwqn3j1uucndgg7",
+          "hidden": false,
+          "title": "Project Management Professional (PMP)",
+          "issuer": "Project Management Institute",
+          "date": "2009",
+          "dates": {
+            "start": "2009",
+            "end": null,
+            "present": false
+          },
+          "website": {
+            "url": "https://www.pmi.org/certifications/certification-resources/registry",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "Integrated management Scope, time, cost, quality, risk management, ...\nTeam management\nCommunications and stakeholder management"
+        }
+      ]
+    },
+    "publications": {
+      "title": "Publications",
+      "icon": "",
+      "columns": 1,
+      "hidden": false,
+      "showHeading": true,
+      "keepTogether": false,
+      "startOnNewPage": false,
+      "items": []
+    },
+    "volunteer": {
+      "title": "Volunteering",
+      "icon": "",
+      "columns": 1,
+      "hidden": false,
+      "showHeading": true,
+      "keepTogether": false,
+      "startOnNewPage": false,
+      "items": []
+    },
+    "references": {
+      "title": "References",
+      "icon": "",
+      "columns": 1,
+      "hidden": false,
+      "showHeading": true,
+      "keepTogether": false,
+      "startOnNewPage": false,
+      "items": []
+    }
+  },
+  "customSections": [
+    {
+      "title": "Courses",
+      "icon": "",
+      "columns": 1,
+      "hidden": false,
+      "showHeading": true,
+      "keepTogether": false,
+      "startOnNewPage": false,
+      "id": "ayarheiigmm4mnlgdtmbusvv",
+      "type": "experience",
+      "items": [
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo62",
+          "hidden": false,
+          "company": "Project Management and Planning. Ms Project 2000",
+          "companyDescription": "",
+          "position": "",
+          "location": "Univesidad de A Coruña",
+          "period": "2003-01-17",
+          "dates": {
+            "start": "2003-01",
+            "end": null,
+            "present": false,
+            "raw": "2003-01-17"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo63",
+          "hidden": false,
+          "company": "Electronic Signature and Digital Certificates in Public Administration",
+          "companyDescription": "",
+          "position": "",
+          "location": "Escuela para las AAPP CaixaNova",
+          "period": "2004-04-26",
+          "dates": {
+            "start": "2004-04",
+            "end": null,
+            "present": false,
+            "raw": "2004-04-26"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo64",
+          "hidden": false,
+          "company": "Introduction to the CMMI Model",
+          "companyDescription": "",
+          "position": "",
+          "location": "Ideas Posibles SL",
+          "period": "2008-03-31",
+          "dates": {
+            "start": "2008-03",
+            "end": null,
+            "present": false,
+            "raw": "2008-03-31"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo65",
+          "hidden": false,
+          "company": "ITIL Fundamentals",
+          "companyDescription": "",
+          "position": "",
+          "location": "Ideas Posibles SL",
+          "period": "2008-03-31",
+          "dates": {
+            "start": "2008-03",
+            "end": null,
+            "present": false,
+            "raw": "2008-03-31"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo66",
+          "hidden": false,
+          "company": "Information Systems Project Management",
+          "companyDescription": "",
+          "position": "",
+          "location": "Ideas Posibles SL",
+          "period": "2008-03-31",
+          "dates": {
+            "start": "2008-03",
+            "end": null,
+            "present": false,
+            "raw": "2008-03-31"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo67",
+          "hidden": false,
+          "company": "European Project Management",
+          "companyDescription": "",
+          "position": "",
+          "location": "Método Consultores",
+          "period": "2008-05-08",
+          "dates": {
+            "start": "2008-05",
+            "end": null,
+            "present": false,
+            "raw": "2008-05-08"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo68",
+          "hidden": false,
+          "company": "International Certifications. Project Management",
+          "companyDescription": "",
+          "position": "",
+          "location": "Método Consultores",
+          "period": "2008-11-28",
+          "dates": {
+            "start": "2008-11",
+            "end": null,
+            "present": false,
+            "raw": "2008-11-28"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo69",
+          "hidden": false,
+          "company": "Customer Satisfaction. Product-Service Management",
+          "companyDescription": "",
+          "position": "",
+          "location": "Learning innova",
+          "period": "2009-02-24",
+          "dates": {
+            "start": "2009-02",
+            "end": null,
+            "present": false,
+            "raw": "2009-02-24"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo70",
+          "hidden": false,
+          "company": "E-commerce",
+          "companyDescription": "",
+          "position": "",
+          "location": "Recol Networks SA",
+          "period": "2010-01-02",
+          "dates": {
+            "start": "2010-01",
+            "end": null,
+            "present": false,
+            "raw": "2010-01-02"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo71",
+          "hidden": false,
+          "company": "Information Security Management Systems according to ISO 27001",
+          "companyDescription": "",
+          "position": "",
+          "location": "Inteco",
+          "period": "2010-03-27",
+          "dates": {
+            "start": "2010-03",
+            "end": null,
+            "present": false,
+            "raw": "2010-03-27"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo72",
+          "hidden": false,
+          "company": "Introduction to Big Data",
+          "companyDescription": "",
+          "position": "",
+          "location": "Centro de Novas Tecnoloxías de Galicia (CNTG)",
+          "period": "2012-12-13",
+          "dates": {
+            "start": "2012-12",
+            "end": null,
+            "present": false,
+            "raw": "2012-12-13"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo73",
+          "hidden": false,
+          "company": "Communication and Leadership",
+          "companyDescription": "",
+          "position": "",
+          "location": "Plan Future",
+          "period": "2013-09-25",
+          "dates": {
+            "start": "2013-09",
+            "end": null,
+            "present": false,
+            "raw": "2013-09-25"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo74",
+          "hidden": false,
+          "company": "Standard CMMI Appraisal Method for Process Improvement",
+          "companyDescription": "",
+          "position": "",
+          "location": "European Software Institute consulting (ESI)",
+          "period": "2014-12-10",
+          "dates": {
+            "start": "2014-12",
+            "end": null,
+            "present": false,
+            "raw": "2014-12-10"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo75",
+          "hidden": false,
+          "company": "Agile IT Project Management with Scrum, Scrumban, and Lean Software",
+          "companyDescription": "",
+          "position": "",
+          "location": "Vitae Consultores",
+          "period": "2015-02-07",
+          "dates": {
+            "start": "2015-02",
+            "end": null,
+            "present": false,
+            "raw": "2015-02-07"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo76",
+          "hidden": false,
+          "company": "Leadership and Management of High-Performance Teams",
+          "companyDescription": "",
+          "position": "",
+          "location": "Universidad Europea de Madrid (a través de MiriadaX)",
+          "period": "2015-10-27",
+          "dates": {
+            "start": "2015-10",
+            "end": null,
+            "present": false,
+            "raw": "2015-10-27"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo77",
+          "hidden": false,
+          "company": "Leadership in Times of Change",
+          "companyDescription": "",
+          "position": "",
+          "location": "Universitas Telefónica (a través de MiriadaX)",
+          "period": "2015-11-08",
+          "dates": {
+            "start": "2015-11",
+            "end": null,
+            "present": false,
+            "raw": "2015-11-08"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo78",
+          "hidden": false,
+          "company": "Effective Presentations 5th Edition",
+          "companyDescription": "",
+          "position": "",
+          "location": "Universidad de Cantabria (a través de MiriadaX)",
+          "period": "2015-11-09",
+          "dates": {
+            "start": "2015-11",
+            "end": null,
+            "present": false,
+            "raw": "2015-11-09"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo79",
+          "hidden": false,
+          "company": "Containers. Introduction to Docker",
+          "companyDescription": "",
+          "position": "",
+          "location": "Centro de Novas Tecnoloxías de Galicia (CNTG)",
+          "period": "2016-02-15",
+          "dates": {
+            "start": "2016-02",
+            "end": null,
+            "present": false,
+            "raw": "2016-02-15"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo80",
+          "hidden": false,
+          "company": "Development of Personal Skills in Project Management, Change Management",
+          "companyDescription": "",
+          "position": "",
+          "location": "Vitae Consultores",
+          "period": "2016-02-27",
+          "dates": {
+            "start": "2016-02",
+            "end": null,
+            "present": false,
+            "raw": "2016-02-27"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo81",
+          "hidden": false,
+          "company": "Web Scale Applications",
+          "companyDescription": "",
+          "position": "",
+          "location": "Centro de Novas Tecnoloxías de Galicia (CNTG)",
+          "period": "2016-03-13",
+          "dates": {
+            "start": "2016-03",
+            "end": null,
+            "present": false,
+            "raw": "2016-03-13"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo82",
+          "hidden": false,
+          "company": "Agility and Lean. Managing 21st Century Projects and Businesses",
+          "companyDescription": "",
+          "position": "",
+          "location": "Universidad Rey Juan Carlos (a través de MiriadaX)",
+          "period": "2016-04-12",
+          "dates": {
+            "start": "2016-04",
+            "end": null,
+            "present": false,
+            "raw": "2016-04-12"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo83",
+          "hidden": false,
+          "company": "Big Data, the Added Value of Data in Your Business",
+          "companyDescription": "",
+          "position": "",
+          "location": "Universidad Católica de Murcia (a través de MiriadaX)",
+          "period": "2016-05-12",
+          "dates": {
+            "start": "2016-05",
+            "end": null,
+            "present": false,
+            "raw": "2016-05-12"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo84",
+          "hidden": false,
+          "company": "Introduction to Data Processing with R and RStudio",
+          "companyDescription": "",
+          "position": "",
+          "location": "Universitat de les Illes Balears (a través de MiriadaX)",
+          "period": "2016-10-31",
+          "dates": {
+            "start": "2016-10",
+            "end": null,
+            "present": false,
+            "raw": "2016-10-31"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo85",
+          "hidden": false,
+          "company": "Application Deployment with Docker",
+          "companyDescription": "",
+          "position": "",
+          "location": "Centro de Novas Tecnoloxías de Galicia (CNTG)",
+          "period": "2017-04-28",
+          "dates": {
+            "start": "2017-04",
+            "end": null,
+            "present": false,
+            "raw": "2017-04-28"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo86",
+          "hidden": false,
+          "company": "Big Data for a Smart City",
+          "companyDescription": "",
+          "position": "",
+          "location": "Universidad Politécnica de Madrid (a través de MiriadaX)",
+          "period": "2017-05-08",
+          "dates": {
+            "start": "2017-05",
+            "end": null,
+            "present": false,
+            "raw": "2017-05-08"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo87",
+          "hidden": false,
+          "company": "Introduction to Machine Learning",
+          "companyDescription": "",
+          "position": "",
+          "location": "Universitas Telefónica (a través de MiriadaX)",
+          "period": "2017-10-17",
+          "dates": {
+            "start": "2017-10",
+            "end": null,
+            "present": false,
+            "raw": "2017-10-17"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo88",
+          "hidden": false,
+          "company": "Big Data. Introduction to Spark",
+          "companyDescription": "",
+          "position": "",
+          "location": "Centro de Supercomputación de Galicia (CESGA)",
+          "period": "2017-11-24",
+          "dates": {
+            "start": "2017-11",
+            "end": null,
+            "present": false,
+            "raw": "2017-11-24"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo89",
+          "hidden": false,
+          "company": "Business Opportunities for the Internet of Things",
+          "companyDescription": "",
+          "position": "",
+          "location": "Univ. Tec. de Chile - INACAP (a través de MiriadaX)",
+          "period": "2018-02-24",
+          "dates": {
+            "start": "2018-02",
+            "end": null,
+            "present": false,
+            "raw": "2018-02-24"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo90",
+          "hidden": false,
+          "company": "Design Thinking for Everyone",
+          "companyDescription": "",
+          "position": "",
+          "location": "Universidad Politécnica de Madrid (a través de MiriadaX)",
+          "period": "2018-03-08",
+          "dates": {
+            "start": "2018-03",
+            "end": null,
+            "present": false,
+            "raw": "2018-03-08"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo91",
+          "hidden": false,
+          "company": "Management, Leadership and Business Development",
+          "companyDescription": "",
+          "position": "",
+          "location": "MRC International training",
+          "period": "2018-04-03",
+          "dates": {
+            "start": "2018-04",
+            "end": null,
+            "present": false,
+            "raw": "2018-04-03"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo92",
+          "hidden": false,
+          "company": "BcU Certified Blockchain Ethereum Professional",
+          "companyDescription": "",
+          "position": "",
+          "location": "Brightest",
+          "period": "2019-04-10",
+          "dates": {
+            "start": "2019-04",
+            "end": null,
+            "present": false,
+            "raw": "2019-04-10"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo93",
+          "hidden": false,
+          "company": "Microservices DevOps with Red Hat OpenShift",
+          "companyDescription": "",
+          "position": "",
+          "location": "Centro de Novas Tecnoloxías de Galicia (CNTG)",
+          "period": "2019-06-13",
+          "dates": {
+            "start": "2019-06",
+            "end": null,
+            "present": false,
+            "raw": "2019-06-13"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo94",
+          "hidden": false,
+          "company": "Scrum Manager",
+          "companyDescription": "",
+          "position": "",
+          "location": "European Business Factory",
+          "period": "2019-09-05",
+          "dates": {
+            "start": "2019-09",
+            "end": null,
+            "present": false,
+            "raw": "2019-09-05"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo95",
+          "hidden": false,
+          "company": "The Art of Selection",
+          "companyDescription": "",
+          "position": "",
+          "location": "Altia",
+          "period": "2020-04-24",
+          "dates": {
+            "start": "2020-04",
+            "end": null,
+            "present": false,
+            "raw": "2020-04-24"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo96",
+          "hidden": false,
+          "company": "Data Security and Protection",
+          "companyDescription": "",
+          "position": "",
+          "location": "Altia",
+          "period": "2020-05-19",
+          "dates": {
+            "start": "2020-05",
+            "end": null,
+            "present": false,
+            "raw": "2020-05-19"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo97",
+          "hidden": false,
+          "company": "Agile Project Portfolio Management",
+          "companyDescription": "",
+          "position": "",
+          "location": "Centro de Novas Tecnoloxías de Galicia (CNTG)",
+          "period": "2022-11-17",
+          "dates": {
+            "start": "2022-11",
+            "end": null,
+            "present": false,
+            "raw": "2022-11-17"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo98",
+          "hidden": false,
+          "company": "Kubernetes. Automation, Scaling and Application Management in Containers",
+          "companyDescription": "",
+          "position": "",
+          "location": "Altia",
+          "period": "2020-11-30",
+          "dates": {
+            "start": "2020-11",
+            "end": null,
+            "present": false,
+            "raw": "2020-11-30"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzlo99",
+          "hidden": false,
+          "company": "ITIL 4 Strategist. Direct, Plan and Improve",
+          "companyDescription": "",
+          "position": "",
+          "location": "Altia",
+          "period": "2021-04-26",
+          "dates": {
+            "start": "2021-04",
+            "end": null,
+            "present": false,
+            "raw": "2021-04-26"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzl100",
+          "hidden": false,
+          "company": "Big Data and Digital Transformation",
+          "companyDescription": "",
+          "position": "",
+          "location": "Formadores IT",
+          "period": "2022-07-26",
+          "dates": {
+            "start": "2022-07",
+            "end": null,
+            "present": false,
+            "raw": "2022-07-26"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzl101",
+          "hidden": false,
+          "company": "Introduction to Artificial Intelligence",
+          "companyDescription": "",
+          "position": "",
+          "location": "Formadores IT",
+          "period": "2022-09-02",
+          "dates": {
+            "start": "2022-09",
+            "end": null,
+            "present": false,
+            "raw": "2022-09-02"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzl102",
+          "hidden": false,
+          "company": "Artificial Intelligence Applied to Business",
+          "companyDescription": "",
+          "position": "",
+          "location": "ATU",
+          "period": "2022-11-17",
+          "dates": {
+            "start": "2022-11",
+            "end": null,
+            "present": false,
+            "raw": "2022-11-17"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzl103",
+          "hidden": false,
+          "company": "Python for Data Science and Machine Learning Bootcamp",
+          "companyDescription": "",
+          "position": "",
+          "location": "UDEMY",
+          "period": "2022-12-08",
+          "dates": {
+            "start": "2022-12",
+            "end": null,
+            "present": false,
+            "raw": "2022-12-08"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzl104",
+          "hidden": false,
+          "company": "Applied Machine Learning using Python",
+          "companyDescription": "",
+          "position": "",
+          "location": "CEINPRO",
+          "period": "2022-12-02",
+          "dates": {
+            "start": "2022-12",
+            "end": null,
+            "present": false,
+            "raw": "2022-12-02"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzl105",
+          "hidden": false,
+          "company": "Google Project Management Professional Certificate",
+          "companyDescription": "",
+          "position": "",
+          "location": "Google",
+          "period": "2023-11-24",
+          "dates": {
+            "start": "2023-11",
+            "end": null,
+            "present": false,
+            "raw": "2023-11-24"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzl106",
+          "hidden": false,
+          "company": "Stratio Augmented Data Fabric Basics Certification",
+          "companyDescription": "",
+          "position": "",
+          "location": "Stratio",
+          "period": "2023-11-07",
+          "dates": {
+            "start": "2023-11",
+            "end": null,
+            "present": false,
+            "raw": "2023-11-07"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzl107",
+          "hidden": false,
+          "company": "Data Analysis and Visualization with Excel and PowerBI",
+          "companyDescription": "",
+          "position": "",
+          "location": "C.D. Competencias Digitales de CLM",
+          "period": "2024-03-27",
+          "dates": {
+            "start": "2024-03",
+            "end": null,
+            "present": false,
+            "raw": "2024-03-27"
+          },
+          "website": {
+            "url": "",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzl108",
+          "hidden": false,
+          "company": "Advanced Program in Agile Project Management. SCRUM",
+          "companyDescription": "",
+          "position": "",
+          "location": "Consellería de emprego, comercio e emigración",
+          "period": "2024-05-27",
+          "dates": {
+            "start": "2024-05",
+            "end": null,
+            "present": false,
+            "raw": "2024-05-27"
+          },
+          "website": {
+            "url": "https://conselleriaemprego.xunta.gal/",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzl109",
+          "hidden": false,
+          "company": "Leaders of the Future",
+          "companyDescription": "",
+          "position": "",
+          "location": "ThePowerMBA",
+          "period": "2025-09-04",
+          "dates": {
+            "start": "2025-09",
+            "end": null,
+            "present": false,
+            "raw": "2025-09-04"
+          },
+          "website": {
+            "url": "https://www.thepowermba.com/",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        },
+        {
+          "id": "o8f82cbym85hcd0b9mfzl110",
+          "hidden": false,
+          "company": "Neo4j Certified Professional",
+          "companyDescription": "",
+          "position": "",
+          "location": "GraphAcademy",
+          "period": "2025-09-07",
+          "dates": {
+            "start": "2025-09",
+            "end": null,
+            "present": false,
+            "raw": "2025-09-07"
+          },
+          "website": {
+            "url": "https://graphacademy.neo4j.com/",
+            "label": "",
+            "inlineLink": false
+          },
+          "description": "",
+          "roles": []
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "template": "gengar",
+    "layout": {
+      "sidebarWidth": 35,
+      "pages": [
+        {
+          "fullWidth": false,
+          "main": [
+            "summary",
+            "profiles",
+            "education",
+            "experience",
+            "projects",
+            "certifications",
+            "ayarheiigmm4mnlgdtmbusvv",
+            "volunteer",
+            "interests",
+            "references"
+          ],
+          "sidebar": [
+            "skills",
+            "awards",
+            "publications",
+            "languages"
+          ]
+        }
+      ]
+    },
+    "page": {
+      "gapX": 4,
+      "gapY": 6,
+      "marginX": 16,
+      "marginY": 16,
+      "format": "a4",
+      "locale": "en-US",
+      "dateFormat": "long",
+      "hideLinkUnderline": false,
+      "hideIcons": false,
+      "hideSectionIcons": true
+    },
+    "design": {
+      "level": {
+        "icon": "star",
+        "type": "circle"
+      },
+      "colors": {
+        "primary": "rgba(37, 99, 235, 1)",
+        "text": "rgba(0, 0, 0, 1)",
+        "background": "rgba(255, 255, 255, 1)"
+      }
+    },
+    "typography": {
+      "body": {
+        "fontFamily": "Open Sans",
+        "fontWeights": [
+          "400"
+        ],
+        "fontSize": 10.5,
+        "lineHeight": 1.5
+      },
+      "heading": {
+        "fontFamily": "Open Sans",
+        "fontWeights": [
+          "600"
+        ],
+        "fontSize": 13.5,
+        "lineHeight": 1.5
+      }
+    },
+    "notes": "",
+    "styleRules": []
+  }
+}
