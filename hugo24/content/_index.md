@@ -41,12 +41,11 @@ sections:
           date_start: "2004-07-01"
           date_end: ""
           description: |-
-              Responsable de Estrategia Tecnológica y Partnerships (2023-):
-              * Definición de la estrategia tecnológica y del plan de acción interno para la adopción de tecnologías innovadoras.
-              * Gestión de alianzas y evaluación de partners tenológicos.
-              * Establecimiento de arquitecturas homologadas y directrices de desarrollo.
-              * Coordinación de la adopción interna de IA generativa y soluciones innovadoras.
-              * Liderazgo de la evaluación de productos y tecnologías emergentes.
+              Responsable de Estrategia Tecnológica y Partners (2023-):
+              * Liderazgo de la adopción corporativa de IA generativa: más de 30 agentes a medida, más de 20 MCPs, 3 copilotos y más de 4500 usuarios.
+              * Observatorio tecnológico y definición de la estrategia tecnológica y del plan de acción interno para la adopción de tecnologías innovadoras.
+              * Gestión de alianzas con más de 100 partners tecnológicos y evaluación de los mismos.
+              * Liderazgo del equipo interno de evaluación de productos y tecnologías emergentes.
 
               Miembro de la Unidad de Riesgos Globales (2021-):
               * Análisis y priorización de riesgos tecnológicos en el grupo.
@@ -135,12 +134,12 @@ sections:
           date_end: ""
           description:  |-
             Integrado dentro de la Dirección de Tecnología, responsable de:
-            * Observatorio tecnológico y detección de tendencias.
+            * Liderazgo de la adopción interna de IA generativa: más de 30 agentes a medida, más de 20 MCPs, 3 copilotos y más de 4500 usuarios.
+            * Observatorio tecnológico y detección de tendencias: actualización anual de más de 10 radares tecnológicos.
             * Definición de la estrategia tecnológica y de líneas de acción.
             * Evaluación de productos y nuevas tecnologías.
-            * Diseño y evolución de arquitecturas homologadas internamente.
             * Visado técnico de propuestas y proyectos.
-            * Gestión y consolidación de relaciones con partners.
+            * Gestión y consolidación de relaciones con más de 100 partners.
             * Difusión y apoyo interno a iniciativas estratégicas.
           url: ""
         - title: Jefe de proyecto - Gerente de proyectos - Preventas

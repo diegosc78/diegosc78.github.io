@@ -18,19 +18,21 @@
 &lt;/ul></description></item><item><title>MyAssistant. Chat IA y agentes inteligentes</title><link>https://diegosc78.github.io/project/2024_myassistant/</link><pubDate>Sun, 01 Sep 2024 00:00:00 +0000</pubDate><guid>https://diegosc78.github.io/project/2024_myassistant/</guid><description>&lt;ul>
 &lt;li>&lt;strong>Objetivo:&lt;/strong> Asistir a todos los empleados de la organización, mejorando su productividad y acceso a la información corporativa.&lt;/li>
 &lt;li>&lt;strong>Descripción:&lt;/strong> Diseño, desarrollo y puesta en marcha de una app de chat y sobre todo de un ecosistema de &lt;strong>agentes inteligentes&lt;/strong> para uso interno en la compañía, integrándose con varios sistemas y bases de datos corporativas para mejorar la productividad y la accesibilidad de la información.&lt;/li>
-&lt;li>&lt;strong>Mi rol en el proyecto:&lt;/strong> Gerente de proyecto. Product Owner.&lt;/li>
+&lt;li>&lt;strong>Mi rol en el proyecto:&lt;/strong> Product Manager.&lt;/li>
 &lt;li>&lt;strong>Tipo de proyecto:&lt;/strong> desarrollo-mantenimiento&lt;/li>
-&lt;li>&lt;strong>Estado:&lt;/strong> en producción, pero todavía en fuerte evolución. Más de 3000 usuarios.&lt;/li>
+&lt;li>&lt;strong>Estado:&lt;/strong> en producción, pero todavía en fuerte evolución. Más de 4500 usuarios en varias compañías y países.&lt;/li>
+&lt;li>&lt;strong>Magnitudes:&lt;/strong> más de 30 agentes y más de 20 MCPs. LLMs on-prem y cloud. Seguridad desde el diseño.&lt;/li>
 &lt;li>&lt;strong>Cliente:&lt;/strong> interno&lt;/li>
-&lt;li>&lt;strong>Tecnologías:&lt;/strong> Python, LLMs, Qdrant, Langgraph, FastAPI, Typesense, LiteLLM, Langfuse, Kubernetes, vLLM&lt;/li>
+&lt;li>&lt;strong>Tecnologías:&lt;/strong> Python, LLMs, Qdrant, Langgraph, FastAPI, Typesense, LiteLLM, Langfuse, Kubernetes, vLLM, MCP, Skills, Open WebUI&lt;/li>
 &lt;li>&lt;strong>Entorno funcional:&lt;/strong> Gestión de conocimiento corporativo. Service Desk. Preventa.&lt;/li>
 &lt;/ul></description></item><item><title>MyCopilot. SDLC apoyado en IA</title><link>https://diegosc78.github.io/project/2024_mycopilot/</link><pubDate>Sun, 01 Sep 2024 00:00:00 +0000</pubDate><guid>https://diegosc78.github.io/project/2024_mycopilot/</guid><description>&lt;ul>
-&lt;li>&lt;strong>Objetivo:&lt;/strong> Asistir a todos los empleados de la organización, mejorando su productividad y acceso a la información corporativa.&lt;/li>
+&lt;li>&lt;strong>Objetivo:&lt;/strong> Ampliar las capacidades de las personas en el ciclo de desarrollo de software y en los servicios TI, mediante un ecosistema completo de herramientas, skills y procesos.&lt;/li>
 &lt;li>&lt;strong>Descripción:&lt;/strong> Definición, implantación y gestión del cambio asociadas a la adopción de distintos copilotos de IA generativa en el ciclo de desarrollo, soporte y mantenimiento de software. Implica desarrollo de componentes (pe. MCPs), también consultoría (definición y gobernanza del programa), evaluaciones tecnológicas (copilotos, modelos, herramientas, skills) y, sobre todo, gestión del cambio organizacional (formación, acompañamiento, &amp;ldquo;evangelización&amp;rdquo;, &amp;hellip;)&lt;/li>
-&lt;li>&lt;strong>Mi rol en el proyecto:&lt;/strong> Gerente de proyecto. Product Owner.&lt;/li>
+&lt;li>&lt;strong>Mi rol en el proyecto:&lt;/strong> Product Manager.&lt;/li>
 &lt;li>&lt;strong>Tipo de proyecto:&lt;/strong> gestión del cambio, consultoría, desarrollo-mantenimiento&lt;/li>
-&lt;li>&lt;strong>Estado:&lt;/strong> en producción. Más de 1500 usuarios.&lt;/li>
+&lt;li>&lt;strong>Estado:&lt;/strong> en producción. Más de 1500 usuarios en varias compañías y países.&lt;/li>
+&lt;li>&lt;strong>Magnitudes:&lt;/strong> 3 copilotos. SDD. Varias aplicaciones propias con IA para el SDLC. LLM on-prem, pasarela MCP y registro de skills.&lt;/li>
 &lt;li>&lt;strong>Cliente:&lt;/strong> interno&lt;/li>
-&lt;li>&lt;strong>Tecnologías:&lt;/strong> Claude, Github Copilot, OpenCode, Cline, MetaMCP, Skills&lt;/li>
+&lt;li>&lt;strong>Tecnologías:&lt;/strong> Claude, Github Copilot, OpenCode, Cline, LiteLLM, Langfuse, MetaMCP, Skills, SkillsHub&lt;/li>
 &lt;li>&lt;strong>Entorno funcional:&lt;/strong> Desarrollo, soporte y mantenimiento de software&lt;/li>
 &lt;/ul></description></item></channel></rss>
