@@ -299,10 +299,4 @@ Hacer siempre en este orden y, tras cada paso, `make build` + `make validate` + 
 
 - TRANSMITIENDO CONOCIMIENTO:
   - Añadir sobre sesiones divulgativas sobre ia generativa
-- WEB:
-  - Web nueva publicada el 29-dic-2026 en GitHub Pages y en Docker Hub (`ponte124/cvweb:26.12.29`). Cambian las URLs respecto a la web anterior
-    (`/project/...` → `/projects/...`, `/post/...` → `/blog/...`, `/talk/...` → `/events/...`, y el español pasa a `/es/`); no hay redirecciones.
-  - **Desplegar en el homelab** la imagen `26.12.29` (paso 5 de [Homelab](#2-homelab-imagen-docker--helm): `image.tag` y `appVersion` en `k8slab/helm-cvweb`, `helm upgrade`).
-  - **Tras publicar**, actualizar la URL de la foto en los CV de rxresu.me y jsonresume.org (`https://diegosc78.github.io/uploads/diego-souto-catoira.jpg`) y comprobar que se ve.
-  - Cabecera de la home: queda espacio vacío bajo la presentación al haber movido Education/Interests; ajustable.
 
