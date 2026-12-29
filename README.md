@@ -276,6 +276,9 @@ Hacer siempre en este orden y, tras cada paso, `make build` + `make validate` + 
 
 ### Trampas conocidas
 
+- **GitHub Pages ignora los ficheros que empiezan por `_`** (Jekyll, que corre por defecto): la hoja de estilos de este kit se llama `css/_entry.<hash>.css`, así que sin un
+  `.nojekyll` en la raíz de `gh-pages` la web se publica **sin estilos** (la home carga, pero con 404 en el CSS). Por eso existe `hugo26/static/.nojekyll`, que Hugo copia a `public/`.
+  Al desplegar, no basta con ver 200 en la home: comprobar también el CSS (`curl -sI https://diegosc78.github.io$(curl -s https://diegosc78.github.io/ | grep -oE '/css/_entry[^"]+\.css' | head -1)`) o abrir la web.
 - **Pagefind 1.6.0 se cuelga** con "instrucción ilegal" (SIGILL) en mi CPU (sin AVX2/BMI2); la 1.4 y la 1.5 funcionan. Por eso `~1.5` en `package.json`.
 - **Tipografías de Google no cargaban:** para fuentes no variables con varios pesos, el kit pide `wght@700,600` (comas, orden descendente) y Google Fonts responde 400.
   Solución: `variable: true` en el paquete de fuentes (`data/fonts/montserrat-roboto.yaml`). Los paquetes del kit `geometric` y parte de `developer`/`editorial` tienen el mismo problema.
