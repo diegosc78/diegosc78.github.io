@@ -1,0 +1,82 @@
+{{/*
+  Bloque propio del proyecto: "responsibility-cards".
+  Tarjetas de responsabilidades vigentes: cabecera con degradado (colores del tema), insignia de periodo, descripción,
+  TODOS los temas como etiquetas y hasta 3 métricas. Sustituye a `focus-areas` del kit, que solo muestra 3 temas
+  ("+N more" en inglés fijo) y exige un número de tarjetas múltiplo de las columnas para verse equilibrado.
+
+  Uso:
+    - block: responsibility-cards
+      content:
+        title: Areas of responsibility
+        subtitle: What I am accountable for today
+        items:
+          - name: ...
+            description: ...
+            icon: hero/rocket-launch
+            period: Since 2023
+            gradient: from-primary-700 to-secondary-500   # opcional (clases Tailwind del tema)
+            topics: [a, b, c]
+            metrics:
+              - { icon: hero/user-group, value: "4500+", label: users }
+*/}}
+{{ $block := .wcBlock }}
+{{ $content := $block.content }}
+{{ if not (reflect.IsMap $content) }}{{ $content = dict }}{{ end }}
+
+{{ $title := "" }}{{ with index $content "title" }}{{ $title = strings.TrimSpace (printf "%v" .) }}{{ end }}
+{{ $subtitle := "" }}{{ with index $content "subtitle" }}{{ $subtitle = strings.TrimSpace (printf "%v" .) }}{{ end }}
+{{ $items := slice }}
+{{ with index $content "items" }}{{ if reflect.IsSlice . }}{{ $items = . }}{{ end }}{{ end }}
+
+<div class="flex flex-col items-center max-w-prose mx-auto gap-3 justify-center">
+  {{ with $title }}<div class="text-3xl font-bold text-gray-900 dark:text-white">{{ . | markdownify | emojify }}</div>{{ end }}
+  {{ with $subtitle }}<p class="mb-6 text-gray-600 dark:text-gray-400">{{ . | markdownify | emojify }}</p>{{ end }}
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto px-6 md:px-0 items-stretch">
+  {{ range $items }}
+    {{ if reflect.IsMap . }}
+      {{ $name := index . "name" | default "" }}
+      {{ $description := index . "description" | default "" }}
+      {{ $icon := index . "icon" | default "hero/briefcase" }}
+      {{ $period := index . "period" | default "" }}
+      {{ $gradient := index . "gradient" | default "from-primary-700 to-secondary-500" }}
+      {{ $topics := slice }}{{ with index . "topics" }}{{ if reflect.IsSlice . }}{{ $topics = . }}{{ end }}{{ end }}
+      {{ $metrics := slice }}{{ with index . "metrics" }}{{ if reflect.IsSlice . }}{{ $metrics = . }}{{ end }}{{ end }}
+      <div class="group h-full flex flex-col bg-white dark:bg-gray-800 rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden">
+        <div class="px-6 pt-6 pb-7 bg-gradient-to-br {{ $gradient }} text-white">
+          <div class="flex items-start justify-between gap-4">
+            <div class="w-14 h-14 rounded-xl bg-white/20 flex items-center justify-center">
+              {{ partial "functions/get_icon" (dict "name" $icon "attributes" "class='w-8 h-8 text-white'") }}
+            </div>
+            {{ with $period }}
+              <span class="px-3 py-1 bg-white/90 text-gray-900 text-xs font-semibold rounded-full">{{ . }}</span>
+            {{ end }}
+          </div>
+          <h3 class="mt-5 text-2xl font-bold leading-snug md:min-h-[4.75rem]">{{ $name | markdownify }}</h3>
+        </div>
+        <div class="flex flex-col flex-1 p-6">
+          <p class="text-gray-600 dark:text-gray-300 mb-5">{{ $description | markdownify }}</p>
+          {{ with $topics }}
+            <div class="flex flex-wrap gap-2 mb-6">
+              {{ range . }}
+                <span class="inline-block px-3 py-1 bg-primary-50 dark:bg-gray-700 text-primary-800 dark:text-primary-200 text-sm font-medium rounded-full border border-primary-200/50 dark:border-primary-800/50">{{ . }}</span>
+              {{ end }}
+            </div>
+          {{ end }}
+          {{ with $metrics }}
+            <div class="mt-auto grid grid-cols-3 gap-3 pt-5 border-t border-gray-200 dark:border-gray-700 text-center">
+              {{ range first 3 . }}
+                <div>
+                  {{ with index . "icon" }}<div class="flex justify-center mb-1 text-primary-600 dark:text-primary-400">{{ partial "functions/get_icon" (dict "name" . "attributes" "class='w-5 h-5'") }}</div>{{ end }}
+                  <div class="text-2xl font-bold text-gray-900 dark:text-white leading-tight">{{ index . "value" }}</div>
+                  <div class="text-xs text-gray-500 dark:text-gray-400 leading-snug">{{ index . "label" }}</div>
+                </div>
+              {{ end }}
+            </div>
+          {{ end }}
+        </div>
+      </div>
+    {{ end }}
+  {{ end }}
+</div>

@@ -1,0 +1,215 @@
+role: Responsable de Estrategia Tecnológica y Partners. Gerente de proyectos
+bio: |
+  Responsable de Estrategia Tecnológica y Partners en Altia, con más de 20 años de experiencia en gestión
+  de proyectos, transformación digital y adopción de nuevas tecnologías. Lidero iniciativas de IA generativa,
+  articulación con partners y mejora continua desde una visión pragmática y orientada al cliente.
+
+affiliations:
+  - name: Altia
+    url: https://altiacompany.com/
+
+links:
+  - icon: at-symbol
+    url: mailto:diego.souto@gmail.com
+    label: Escríbeme
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/diegosouto
+  - icon: brands/github
+    url: https://github.com/diegosc78
+  - icon: brands/docker
+    url: https://hub.docker.com/u/ponte124
+
+interests:
+  - Viajar
+  - LLMs. RAG. Agentes autónomos
+  - IoT. Domótica
+  - Homelabs. Kubernetes
+  - IaC. CI/CD. Automatización
+
+education:
+  - degree: Ingeniero en Informática
+    institution: Universidad de A Coruña
+    start: 2000-10-01
+    end: 2003-06-30
+    year: '2000 – 2003'
+  - degree: Ingeniero Técnico en Informática de Gestión
+    institution: Universidad de A Coruña
+    start: 1996-10-01
+    end: 1999-06-30
+    year: '1996 – 1999'
+
+experience:
+  - role: Responsable de Estrategia Tecnológica y Partners
+    org: Altia
+    start: 2023-01-01
+    summary: |
+      - Liderazgo de la adopción corporativa de IA
+      - Miembro de la Unidad de Riesgos Globales del grupo
+      - Observatorio tecnológico y definición de la estrategia tecnológica de la compañía
+      - Gestión de las relaciones con partners
+      - Liderazgo del equipo interno de evaluación de productos
+
+      **Logros**
+      - Líder de la adopción interna de IA: más de 30 agentes a medida, más de 20 MCPs, 3 copilotos y más de 4500 usuarios
+      - Actualización anual de más de 10 radares tecnológicos para su difusión interna y la toma de decisiones
+      - Definición de la estrategia tecnológica de la compañía: formación, certificaciones, innovación, alianzas, ...
+      - Gestión de las relaciones con más de 100 partners tecnológicos
+      - Definición de estrategias globales de mitigación de riesgos vinculados a la tecnología
+      - Varias evaluaciones de producto al año
+      - Actualización y mantenimiento del catálogo de soluciones
+      - Liderazgo de algunos proyectos internos de innovación
+  - role: Responsable de Formación
+    org: Altia
+    start: 2012-01-01
+    end: 2017-12-31
+    summary: |
+      - Coordinación global de las acciones de formación de la compañía
+      - Colaboración en la definición de las líneas estratégicas de formación
+
+      **Logros**
+      - Coordinación de más de 150 acciones formativas al año
+      - Definición de líneas estratégicas de formación alineadas con los objetivos de la compañía
+      - Implantación de una plataforma corporativa de formación
+  - role: Jefe de Proyecto y Gerente de Proyectos
+    org: Altia
+    start: 2006-01-01
+    summary: |
+      - Gestión de proyectos de desarrollo y mantenimiento, principalmente en tecnologías Java
+      - Gestión de proyectos de integración de sistemas
+      - Gestión de proyectos de consultoría
+      - Gestión de proyectos de implantación de soluciones
+      - Liderazgo de proyectos de innovación
+      - Colaboración en la evolución del modelo de procesos corporativo
+      - Colaboración en la implantación y certificación de modelos de calidad
+
+      **Logros**
+      - Gestión de más de 20 proyectos durante todo su ciclo de vida
+      - Gestión de algunos proyectos grandes (>1 M€)
+      - Dirección de equipos de hasta 15 personas
+      - Alto grado de satisfacción de los clientes
+      - Desarrollo de negocio con los clientes con un enfoque win-win
+  - role: Analista-Programador y Consultor
+    org: Altia
+    start: 2004-01-01
+    end: 2006-12-31
+    summary: |
+      - Proyectos de desarrollo y mantenimiento de aplicaciones J2EE
+      - Consultoría estratégica de sistemas y de seguridad
+
+      **Logros**
+      - Desarrollo full stack en Java con Hibernate, Spring, Struts, JSTL, ...
+      - Software hecho para durar: algunos sistemas siguen activos tras más de 15 años
+  - role: Jefe de proyecto
+    org: GIG y Centro Gerontológico La Milagrosa
+    start: 2003-01-01
+    end: 2004-12-31
+    summary: |
+      - Liderazgo del proyecto de mantenimiento del sistema de gestión del Plan Gallego de Inclusión Social
+      - Colaboración en proyectos de I+D+i
+      - Liderazgo del proyecto de desarrollo de la gestión del expediente clínico gerontológico
+
+      **Logros**
+      - La satisfacción de crear software que ayuda a personas vulnerables
+  - role: Analista-Programador
+    org: Level Telecom SL
+    start: 1999-01-01
+    end: 2000-12-31
+    summary: |
+      - Consultoría para la implantación de un ERP en el sector textil
+      - Desarrollo de componentes de integración EDI
+      - Mantenimiento de webs
+
+      **Logros**
+      - Aprendí mucho sobre procesos de negocio y proyectos de software, aun en poco tiempo
+  - role: Programador. Técnico de sistemas
+    org: Universidad de A Coruña
+    start: 1998-01-01
+    end: 2002-12-31
+    summary: |
+      Becario en el Centro de Cálculo y en el departamento TIC de la Universidad:
+      - Instalación y configuración de servidores
+      - Mantenimiento de webs
+
+skills:
+  - name: Técnicas
+    items:
+      - label: Kubernetes
+        level: 4
+      - label: Linux
+        level: 4
+      - label: LLMs
+        level: 3
+      - label: IoT
+        level: 4
+      - label: EAI-SOA
+        level: 3
+      - label: Java
+        level: 4
+      - label: JavaScript
+        level: 3
+      - label: Smart Cards
+        level: 4
+      - label: Blockchain
+        level: 2
+      - label: DevOps
+        level: 3
+  - name: Personales
+    items:
+      - label: Organización
+        level: 5
+      - label: Comunicación
+        level: 4
+      - label: Liderazgo
+        level: 4
+      - label: Gestión de proyectos
+        level: 5
+      - label: Proactividad
+        level: 4
+      - label: Mejora continua
+        level: 5
+      - label: Orientación a cliente
+        level: 4
+      - label: Jugador de equipo
+        level: 4
+      - label: Aprendizaje continuo
+        level: 5
+
+languages:
+  - name: Español
+    level: 5
+    label: Nativo
+  - name: Inglés
+    level: 3
+    label: B2
+
+awards:
+  - title: Neo4j Certified Professional
+    awarder: Graph Academy (Neo4j)
+    date: "2025-09-05"
+    summary: Modelado de datos en grafo, lenguaje Cypher y Neo4j con Python.
+    icon: hero/check-badge
+  - title: Stratio Augmented Data Fabric Basics Certification
+    awarder: Stratio
+    date: "2023-11-07"
+    summary: Plataforma Stratio, Augmented Data Governance y entorno analítico Rocket.
+    icon: hero/check-badge
+  - title: BcU Certified Blockchain Ethereum Professional (CBEP)
+    awarder: Blockchain United
+    date: "2019-04-10"
+    summary: Blockchain, smart contracts, trabajo con la plataforma Ethereum, desarrollo de DApps y tokenomics.
+    icon: hero/check-badge
+  - title: Scrum Master
+    awarder: ScrumManager
+    date: "2019-09-06"
+    summary: Nivel experto.
+    icon: hero/check-badge
+  - title: Project Management Professional (PMP)
+    awarder: Project Management Institute
+    date: "2009-10-10"
+    summary: Gestión integrada; gestión de alcance, tiempo, costes, calidad y riesgos; gestión de equipos; gestión de comunicaciones e interesados.
+    icon: hero/check-badge
+  - title: Premio al estudiante de Ingeniería Técnica en Informática 1999
+    awarder: Universidad de A Coruña
+    date: "1999-06-01"
+    summary: Premio concedido por la Universidad de A Coruña (junio de 1999).
+    icon: hero/trophy

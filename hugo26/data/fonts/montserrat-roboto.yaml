@@ -1,0 +1,40 @@
+# Paquete de tipografía propio (no existe en el kit): títulos en Montserrat, texto en Roboto y código en Roboto Mono,
+# la misma tipografía que tenía la versión anterior de la web.
+# Formato idéntico al de los paquetes del kit (modules/blox/data/fonts/*.yaml); se selecciona en
+# config/_default/params.yaml -> hugoblox.typography.pack
+hugoblox:
+  meta:
+    format: "hugoblox-font@1"
+    name: "Montserrat + Roboto"
+    vendor: "diegosc78"
+    version: "1.0.0"
+    license: "MIT"
+    description: "Sans-serif limpia: títulos en Montserrat, texto en Roboto (tipografía del CV anterior)"
+
+  families:
+    heading: "Montserrat"
+    body: "Roboto"
+    code: "Roboto Mono"
+
+  # El primer peso de cada lista es el peso por defecto; el segundo del cuerpo es la "negrita".
+  weights:
+    heading: [700, 600]
+    body: [400, 700]
+    code: [400]
+
+  # OJO: imprescindible `variable: true` en Montserrat y Roboto. Con fuentes "estáticas" y varios pesos el kit
+  # genera `family=Montserrat:wght@700,600` (comas, descendente) y Google Fonts responde 400: la fuente no
+  # carga y se ve la de reserva del sistema. Con `variable` pide `wght@100..900`, que sí es válido.
+  variable:
+    heading: true
+    body: true
+    code: false
+
+  leading:
+    heading: 1.2
+    body: 1.65
+    code: 1.5
+
+  tracking:
+    heading: "0"
+    body: "0"

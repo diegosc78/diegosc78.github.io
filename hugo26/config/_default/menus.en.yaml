@@ -1,0 +1,23 @@
+# Navigation links (English). `/#id` links to the home block with that `id`.
+main:
+  - name: About
+    url: /
+    weight: 10
+  - name: Experience
+    url: experience/
+    weight: 20
+  - name: Projects
+    url: /#projects
+    weight: 30
+  - name: Courses
+    url: /#courses
+    weight: 40
+  - name: Teaching
+    url: /#talks
+    weight: 50
+  - name: Articles
+    url: /#posts
+    weight: 60
+  - name: Contact
+    url: /#contact
+    weight: 70

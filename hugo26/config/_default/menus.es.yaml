@@ -1,0 +1,23 @@
+# Enlaces de navegación (español). `/#id` enlaza con el bloque de la home que tenga ese `id`.
+main:
+  - name: Perfil
+    url: /
+    weight: 10
+  - name: Experiencia
+    url: experiencia/
+    weight: 20
+  - name: Proyectos
+    url: /#projects
+    weight: 30
+  - name: Cursos
+    url: /#courses
+    weight: 40
+  - name: Docencia
+    url: /#talks
+    weight: 50
+  - name: Artículos
+    url: /#posts
+    weight: 60
+  - name: Contacto
+    url: /#contact
+    weight: 70

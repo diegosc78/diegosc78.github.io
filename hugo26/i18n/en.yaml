@@ -1,0 +1,15 @@
+# Site-specific translations (override the kit's modules/blox/i18n/en.yaml)
+
+# Custom publication type "course" (see content/publications/*/index.*.md)
+- id: pub_course
+  translation: Course
+
+# En este sitio "publications" son los cursos recibidos: textos de botones y títulos de archivo
+- id: more_publications
+  translation: See all courses
+- id: more_talks
+  translation: See all training
+- id: publications
+  translation: Courses
+- id: events
+  translation: Training delivered

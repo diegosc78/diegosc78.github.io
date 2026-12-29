@@ -13,19 +13,18 @@ hugoblox:
   # ────────────────────────────────────────────────────────────────────────────
   identity:
     # Site name - shown in navbar, footer, copyright, and browser title by default
-    name: "Your Name"
+    name: "Diego Souto"
     # Legal entity for copyright notices (defaults to name if not set)
     organization: ""
     # Schema.org type for structured data
     type: person # person | organization | local_business
     # Short tagline displayed on your site
-    tagline: ""
+    tagline: "Technology strategy, partnerships and generative AI"
     # Site meta description for search engines and social sharing
-    description: "The highly-customizable Hugo Academic theme powered by HugoBlox
-      Kit. Easily create your personal academic website."
+    description: "CV of Diego Souto Catoira, Technology Strategy and Partners Manager at Altia. Project and program management, generative AI adoption, cloud architectures and DevOps."
     # Social accounts (used for meta tags like Twitter Cards)
     social:
-      twitter: "GoOwnable" # Twitter/X handle for Twitter Cards (without @)
+      twitter: "" # Twitter/X handle for Twitter Cards (without @)
 
   # ────────────────────────────────────────────────────────────────────────────
   # THEME
@@ -35,7 +34,7 @@ hugoblox:
     # Mode: 'light', 'dark', or 'system' (follows OS preference)
     mode: system
     # Theme pack: name from data/themes/ or { light: "x", dark: "y" } for mix-and-match
-    pack: "default"
+    pack: "coffee"
     # Optional: Override theme pack colors
     colors:
       primary: "" # Tailwind palette name or hex (e.g., "indigo" or "#6366f1")
@@ -61,7 +60,7 @@ hugoblox:
   # ────────────────────────────────────────────────────────────────────────────
   typography:
     # Theme pack: name from data/fonts/
-    pack: "academic"
+    pack: "montserrat-roboto" # propio, ver data/fonts/montserrat-roboto.yaml (alternativas del kit: modern, geometric, humanist, system...)
 
   # ────────────────────────────────────────────────────────────────────────────
   # LAYOUT
@@ -90,13 +89,14 @@ hugoblox:
     # Feature toggles
     search: true
     theme_toggle: true
-    theme_picker: true
+    theme_picker: false # Coffee es el único tema (sí se mantiene el conmutador claro/oscuro)
     language_switcher: true
     # Call-to-action button
     cta:
-      enable: false
-      text: ""
-      url: ""
+      enable: true
+      text: "Download CV"
+      # Misma ruta en ambos idiomas: el kit antepone /es/ en la versión española, donde está el PDF en español
+      url: "uploads/CV_DiegoSoutoCatoira.pdf"
 
   # ────────────────────────────────────────────────────────────────────────────
   # FOOTER
@@ -105,9 +105,9 @@ hugoblox:
   footer:
     # Footer style variant
     style: minimal # minimal | columns | centered
-    language_switcher: true
-    # Custom footer text (HTML supported)
-    text: ""
+    language_switcher: false
+    # Custom footer text (Markdown)
+    text: "[Privacy policy](/privacy/) · [Terms](/terms/)"
 
   # ────────────────────────────────────────────────────────────────────────────
   # COPYRIGHT
@@ -146,8 +146,8 @@ hugoblox:
       allow:
         - /
       disallow: []
-      note: "Guidance for AI crawlers - customize to match your public content."
-      contact: ""
+      note: "Public CV of Diego Souto Catoira. Content may be quoted with attribution and a link back to this site."
+      contact: "diego.souto@gmail.com"
 
   # ────────────────────────────────────────────────────────────────────────────
   # CONTENT
@@ -240,8 +240,8 @@ hugoblox:
   # Regional formatting preferences
   # ────────────────────────────────────────────────────────────────────────────
   locale:
-    date_format: "Jan 2, 2006" # Go time format
-    time_format: "3:04 PM"
+    date_format: "2 Jan 2006" # Go time format
+    time_format: "15:04"
     address_format: en-us
 
   # ────────────────────────────────────────────────────────────────────────────

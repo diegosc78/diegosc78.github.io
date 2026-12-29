@@ -1,0 +1,17 @@
+/*
+  Ajustes de estilo propios del sitio.
+
+  El kit incorpora a la hoja de Tailwind cualquier fichero llamado style.css que esté en una subcarpeta de
+  css/hbx/blocks/ (ver layouts/_partials/css.html del módulo blox). OJO: debe llamarse style.css y estar dentro de
+  una subcarpeta; un .css suelto en blocks/ o en blocks/shared/ NO se incluye. Y no escribir en estos comentarios la
+  secuencia de asterisco y barra (el patron de rutas con doble asterisco la contiene): cierra el comentario y rompe el CSS.
+
+  Código en línea sin las comillas invertidas decorativas que añade Tailwind Typography
+  (sin esto, el código en línea se veía rodeado de comillas invertidas).
+  Hace falta una regla SIN capa: la del propio kit está en la capa "components" y la de Typography en "utilities",
+  y en CSS gana siempre la capa posterior sin importar la especificidad.
+*/
+.prose code::before,
+.prose code::after {
+  content: none;
+}

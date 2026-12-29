@@ -1,0 +1,215 @@
+role: Technology Strategy and Partners Manager. Program Manager
+bio: |
+  Technology Strategy and Partners Manager at Altia, with over 20 years of experience in project management,
+  digital transformation and the adoption of new technologies. I lead generative AI initiatives, partner
+  engagement and continuous improvement with a pragmatic, customer-focused approach.
+
+affiliations:
+  - name: Altia
+    url: https://altiacompany.com/
+
+links:
+  - icon: at-symbol
+    url: mailto:diego.souto@gmail.com
+    label: Email me
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/diegosouto
+  - icon: brands/github
+    url: https://github.com/diegosc78
+  - icon: brands/docker
+    url: https://hub.docker.com/u/ponte124
+
+interests:
+  - Travel
+  - LLMs. RAG. Autonomous agents
+  - IoT. Home automation
+  - Homelabs. Kubernetes
+  - IaC. CI/CD. Automation
+
+education:
+  - degree: Engineer, Computer Engineering
+    institution: University of A Coruña
+    start: 2000-10-01
+    end: 2003-06-30
+    year: '2000 – 2003'
+  - degree: Technical Engineer, Technical Computer Engineering in Management
+    institution: University of A Coruña
+    start: 1996-10-01
+    end: 1999-06-30
+    year: '1996 – 1999'
+
+experience:
+  - role: Technology Strategy and Partners Manager
+    org: Altia
+    start: 2023-01-01
+    summary: |
+      - Corporate AI adoption leadership
+      - Group Global Risks Unit member
+      - Technology observatory and definition of the company's technology strategy
+      - Management of partner relationships
+      - Leadership of the internal product evaluation team
+
+      **Highlights**
+      - AI internal adoption leader: 30+ custom AI agents, 20+ MCPs, 3 copilots, 4,500+ users
+      - Yearly update of 10+ tech radars for internal dissemination and decision-making
+      - Defining the company's technology strategy: training, certifications, innovation, alliances, ...
+      - Managing relationships with more than 100 technology partners
+      - Establishing global risk mitigation strategies linked to technology
+      - Multiple product evaluations per year
+      - Updating and maintaining the solutions catalog
+      - Leading some internal innovation projects
+  - role: Training Manager
+    org: Altia
+    start: 2012-01-01
+    end: 2017-12-31
+    summary: |
+      - Coordination of the company's global training activities
+      - Collaboration in defining strategic training guidelines
+
+      **Highlights**
+      - Coordinated more than 150 training activities per year
+      - Defined strategic training guidelines aligned with company objectives
+      - Implemented a corporate training platform
+  - role: Project and Program Manager
+    org: Altia
+    start: 2006-01-01
+    summary: |
+      - Management of development and maintenance projects, primarily in Java technologies
+      - Management of system integration projects
+      - Management of consulting projects
+      - Management of solution implementation projects
+      - Leadership of innovation projects
+      - Collaboration in the evolution of the corporate process model
+      - Collaboration in the implementation and certification of quality models
+
+      **Highlights**
+      - Managed more than 20 projects throughout their entire lifecycle
+      - Managed some big projects (>€1M)
+      - Led teams of up to 15 members
+      - Achieved a high customer satisfaction rate
+      - Developed business with customers with a win-win approach
+  - role: Analyst-Developer, Consultant
+    org: Altia
+    start: 2004-01-01
+    end: 2006-12-31
+    summary: |
+      - Development and maintenance projects for J2EE applications
+      - Strategic systems and security consulting
+
+      **Highlights**
+      - Full-stack development in Java with Hibernate, Spring, Struts, JSTL, ...
+      - Made software to last: some systems have been active for more than 15 years
+  - role: Project Manager
+    org: GIG and La Milagrosa Gerontological Center
+    start: 2003-01-01
+    end: 2004-12-31
+    summary: |
+      - Led the maintenance project for the Galician Social Inclusion Plan management system
+      - Collaborated in R&D&i projects
+      - Led the development project for gerontological clinical record management
+
+      **Highlights**
+      - The satisfaction of making software that helps vulnerable people
+  - role: Analyst-Programmer
+    org: Level Telecom SL
+    start: 1999-01-01
+    end: 2000-12-31
+    summary: |
+      - Consulting for ERP implementation in the textile sector
+      - Development of EDI integration components
+      - Web maintenance
+
+      **Highlights**
+      - Learned a lot about business processes and software projects, even in a short time
+  - role: Programmer. Systems Technician
+    org: University of A Coruña
+    start: 1998-01-01
+    end: 2002-12-31
+    summary: |
+      Intern at the University's Computing Center and IT department:
+      - Server installation and configuration
+      - Web maintenance
+
+skills:
+  - name: Technical
+    items:
+      - label: Kubernetes
+        level: 4
+      - label: Linux
+        level: 4
+      - label: LLMs
+        level: 3
+      - label: IoT
+        level: 4
+      - label: EAI-SOA
+        level: 3
+      - label: Java
+        level: 4
+      - label: JavaScript
+        level: 3
+      - label: Smart cards
+        level: 4
+      - label: Blockchain
+        level: 2
+      - label: DevOps
+        level: 3
+  - name: Soft skills
+    items:
+      - label: Organization
+        level: 5
+      - label: Communication
+        level: 4
+      - label: Leadership
+        level: 4
+      - label: Project management
+        level: 5
+      - label: Proactivity
+        level: 4
+      - label: Continuous improvement
+        level: 5
+      - label: Customer orientation
+        level: 4
+      - label: Team player
+        level: 4
+      - label: Continuous learning
+        level: 5
+
+languages:
+  - name: Spanish
+    level: 5
+    label: Native
+  - name: English
+    level: 3
+    label: B2
+
+awards:
+  - title: Neo4j Certified Professional
+    awarder: Graph Academy (Neo4j)
+    date: "2025-09-05"
+    summary: Graph data modeling, Cypher query language and Neo4j with Python.
+    icon: hero/check-badge
+  - title: Stratio Augmented Data Fabric Basics Certification
+    awarder: Stratio
+    date: "2023-11-07"
+    summary: Stratio platform, Augmented Data Governance and the Rocket analytical environment.
+    icon: hero/check-badge
+  - title: BcU Certified Blockchain Ethereum Professional (CBEP)
+    awarder: Blockchain United
+    date: "2019-04-10"
+    summary: Blockchain, smart contracts, working with the Ethereum platform, DApp development and tokenomics.
+    icon: hero/check-badge
+  - title: Scrum Master
+    awarder: ScrumManager
+    date: "2019-09-06"
+    summary: Expert level.
+    icon: hero/check-badge
+  - title: Project Management Professional (PMP)
+    awarder: Project Management Institute
+    date: "2009-10-10"
+    summary: Integrated management; scope, time, cost, quality and risk management; team management; communications and stakeholder management.
+    icon: hero/check-badge
+  - title: IT Tech Engineering Student prize 1999
+    awarder: University of A Coruña
+    date: "1999-06-01"
+    summary: Prize awarded by the University of A Coruña (June 1999).
+    icon: hero/trophy

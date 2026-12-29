@@ -1,0 +1,15 @@
+# Ajustes específicos de la versión en español: se combinan con params.yaml (el valor español prevalece).
+hugoblox:
+  identity:
+    tagline: "Estrategia tecnológica, partners e IA generativa"
+    description: "CV de Diego Souto Catoira, responsable de estrategia tecnológica y partners en Altia. Gestión de proyectos y programas, adopción de IA generativa, arquitecturas cloud y DevOps."
+  header:
+    cta:
+      text: "Descargar CV"
+  footer:
+    text: "[Política de privacidad](/es/privacy/) · [Términos](/es/terms/)"
+  copyright:
+    notice: "© {year} {name}. Esta obra se publica bajo licencia {license}"
+  seo:
+    ai:
+      note: "CV público de Diego Souto Catoira. El contenido puede citarse con atribución y enlace a este sitio."

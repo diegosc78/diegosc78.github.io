@@ -1,25 +1,18 @@
+// Dev Container para VS Code ("Reopen in Container" abriendo la carpeta hugo26/).
+// Usa el MISMO entorno que el Makefile (../Dockerfile.dev: Hugo extended + Node 24 + Go).
+// NO PROBADO desde la línea de comandos: la vía soportada y verificada es `make serve` / `make build` desde el host.
+// Con Docker rootless el usuario root del contenedor equivale a tu usuario del host; con Docker "rootful" los ficheros
+// generados quedarían como root (cambia remoteUser o usa rootless).
 {
-  "name": "HugoBlox Codespace",
-  "image": "ghcr.io/HugoBlox/hugo-blox-dev:hugo0.162.0",
-  "updateContentCommand": "pnpm install --frozen-lockfile --prefer-offline",
-  "postCreateCommand": "pnpm --version && hugo version",
-  "customizations": {
-    "vscode": {
-      "extensions": [
-        "ownable.ownable"
-      ]
-    }
+  "name": "CV web (Hugo + HugoBlox)",
+  "build": {
+    "dockerfile": "../Dockerfile.dev",
+    "context": "."
   },
-  "mounts": [
-    "source=pnpm-store,target=/home/vscode/.local/share/pnpm,type=volume"
-  ],
-  "remoteUser": "vscode",
-  "forwardPorts": [
-    1313
-  ],
+  "remoteUser": "root",
+  "postCreateCommand": "pnpm install --frozen-lockfile && hugo version",
+  "forwardPorts": [1313],
   "portsAttributes": {
-    "1313": {
-      "label": "Hugo Server"
-    }
+    "1313": { "label": "Hugo server" }
   }
 }

@@ -1,0 +1,35 @@
+{{/*
+  Datos estructurados schema.org/Person en la home de cada idioma (puesto y descripción tomados del autor del idioma
+  actual: data/<lang>/authors/me.yaml). Complementa el WebSite+SearchAction que ya emite el kit.
+*/}}
+{{- if .IsHome -}}
+  {{- $p := partial "functions/get_author_profile" (dict "slug" "me") -}}
+  {{- $same := slice -}}
+  {{- range $p.links -}}
+    {{- if findRE `^https?://` .url -}}{{- $same = $same | append .url -}}{{- end -}}
+  {{- end -}}
+  {{- $skills := slice -}}
+  {{- with $p.skills -}}
+    {{- with index . 0 -}}{{- range .items -}}{{- $skills = $skills | append .label -}}{{- end -}}{{- end -}}
+  {{- end -}}
+  {{- $person := dict
+      "@context" "https://schema.org"
+      "@type" "Person"
+      "@id" (printf "%s#person" site.Home.Permalink)
+      "name" $p.title
+      "givenName" $p.name_given
+      "familyName" $p.name_family
+      "jobTitle" $p.role
+      "description" ($p.bio | plainify | strings.TrimSpace)
+      "url" site.Home.Permalink
+      "sameAs" $same
+      "worksFor" (dict "@type" "Organization" "name" "Altia" "url" "https://altiacompany.com/")
+      "alumniOf" (dict "@type" "CollegeOrUniversity" "name" "Universidad de A Coruña" "url" "https://www.udc.es/")
+      "knowsLanguage" (slice "es" "en")
+      "knowsAbout" $skills -}}
+  {{- with $p.avatar -}}
+    {{- $img := .Fill "400x400 Smart q85" -}}
+    {{- $person = merge $person (dict "image" $img.Permalink) -}}
+  {{- end }}
+<script type="application/ld+json">{{ $person | jsonify (dict "indent" "  ") | safeJS }}</script>
+{{- end -}}

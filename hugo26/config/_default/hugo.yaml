@@ -6,7 +6,7 @@
 # Website name (set in params.yaml under hugoblox.branding.name)
 title: ''
 # Website URL
-baseURL: 'https://example.com/'
+baseURL: 'https://diegosc78.github.io/'
 
 ############################
 ## LANGUAGE
@@ -43,13 +43,18 @@ footnotereturnlinkcontents: <sup>^</sup>
 ignoreFiles: [".ipynb_checkpoints$", "\\.Rmd$", "\\.Rmarkdown$", "_cache$"]
 disableAliases: true
 outputs:
-  home: [HTML, RSS, headers, redirects, backlinks]
+  # LLM = genera /llms.txt (directivas para crawlers de IA; ver params seo.ai)
+  home: [HTML, RSS, headers, redirects, backlinks, LLM]
   section: [HTML, RSS]
 imaging:
   resampleFilter: lanczos
-  quality: 90
+  # Hugo >= 0.163: calidad y hint por formato (las claves planas imaging.quality/hint están obsoletas)
+  jpeg:
+    quality: 90
+  webp:
+    quality: 90
+    hint: picture
   anchor: smart
-  hint: picture
 timeout: 600000
 taxonomies:
   author: authors
@@ -61,5 +66,9 @@ markup:
     lineNos: false
 security:
   _merge: deep
+  # Hugo >= 0.17x exige permitir explícitamente a Tailwind (css.TailwindCSS). Sin esto el build falla con
+  # 'TAILWINDCSS: ... "tailwindcss" is not whitelisted in policy "security.exec.allow"'.
+  exec:
+    allow: ['^(dart-)?sass$', '^go$', '^git$', '^node$', '^npx$', '^postcss$', '^tailwindcss$']
 sitemap:
   _merge: deep

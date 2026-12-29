@@ -1,0 +1,3 @@
+# Solo public/ entra en el contexto de build (el resto, p. ej. node_modules, pesa mucho y no se usa)
+*
+!public

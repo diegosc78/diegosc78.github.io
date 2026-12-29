@@ -1,0 +1,23 @@
+# Entorno de desarrollo/build del CV web (HugoBlox kit, Tailwind v4).
+# Hugo >= 0.17x necesita Node moderno (>= 22; usa --permission/--allow-addons para Tailwind)
+# y una glibc reciente (Debian bookworm o posterior): no sirve una imagen antigua (bullseye + Node 20).
+# Versiones fijadas aquí: Hugo (ARG HUGO_VERSION), Node (imagen base), Go (stage `go`). Ver README raíz > Actualizaciones.
+FROM golang:1.23-bookworm AS go
+
+FROM node:24-bookworm
+ARG HUGO_VERSION=0.173.2
+
+COPY --from=go /usr/local/go /usr/local/go
+ENV PATH=/usr/local/go/bin:$PATH
+
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends git ca-certificates wget \
+ && rm -rf /var/lib/apt/lists/* \
+ && wget -q "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.tar.gz" -O /tmp/hugo.tgz \
+ && tar -xzf /tmp/hugo.tgz -C /usr/local/bin hugo \
+ && rm /tmp/hugo.tgz \
+ && corepack enable \
+ && git config --system --add safe.directory '*'
+
+WORKDIR /work
+EXPOSE 1313

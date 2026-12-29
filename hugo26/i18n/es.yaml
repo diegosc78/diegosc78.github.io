@@ -1,0 +1,14 @@
+# Traducciones propias del sitio. Tienen prioridad sobre las del kit (modules/blox/i18n/es.yaml).
+
+# Tipo de publicación personalizado ("curso"); ver content/publications/*/index.md
+- id: pub_course
+  translation: Curso
+
+- id: more_publications
+  translation: Ver todos los cursos
+- id: more_talks
+  translation: Ver toda la formación
+- id: publications
+  translation: Cursos
+- id: events
+  translation: Formación impartida

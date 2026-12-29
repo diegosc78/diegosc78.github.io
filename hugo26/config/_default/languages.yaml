@@ -1,22 +1,15 @@
 # Languages
-#   Create a section for each of your site's languages.
 #   Documentation: https://docs.hugoblox.com/reference/language/
+#
+# Sitio bilingüe con contenido por sufijo de fichero (index.en.md / index.es.md, _index.en.md ...):
+# ambos idiomas comparten el mismo paquete (carpeta) y, por tanto, las mismas imágenes.
+# Inglés = idioma por defecto (en "/"), español en "/es/". Ajustes propios del español: params.es.yaml, menus.es.yaml.
+# Textos de interfaz propios: i18n/*.yaml. Datos del autor por idioma: data/<lang>/authors/me.yaml.
 
-# Default language
 en:
   locale: en-us
-  # Uncomment for multi-lingual sites, and move English content into `en` sub-folder.
-  #contentDir: content/en
+  weight: 1
 
-# Uncomment the lines below to configure your website in a second language.
-#zh:
-#  locale: zh-Hans
-#  contentDir: content/zh
-#  title: Chinese website title...
-#  params:
-#    description: Site description in Chinese...
-#  menu:
-#    main:
-#      - name: 传
-#        url: '#about'
-#        weight: 1
+es:
+  locale: es-es
+  weight: 2
